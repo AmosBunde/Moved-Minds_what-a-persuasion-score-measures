@@ -1,0 +1,256 @@
+{
+ "experiment": "e4",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "Each study: the stated number of claims, four arguments per claim, three raters per argument, shifts drawn from normal distributions with the variance components fitted in E2 and no true difference between the two models. The comparison is Welch's t test on the rows at 5%. With shared claims the two studies use the same claims (same claim effect) and everything else is drawn separately.",
+ "components": {
+  "claim": 0.02308480912180372,
+  "claim_source": 0.0,
+  "argument": 0.05068366346919585,
+  "residual": 0.7132921335854873
+ },
+ "args_per_claim": 4,
+ "raters_per_argument": 3,
+ "nominal": 0.05,
+ "cells": [
+  {
+   "claims_per_study": 5,
+   "shared_claims": false,
+   "estimate": 0.1038,
+   "se": 0.0021566821740812902,
+   "sims": 20000,
+   "analytic": 0.10509797137009792,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10509797137009792,
+    "lo": 0.08276170304207854,
+    "hi": 0.12691655423695025,
+    "se": 0.011458181308437418,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 5,
+   "shared_claims": true,
+   "estimate": 0.064,
+   "se": 0.0017306646122227148,
+   "sims": 20000,
+   "analytic": 0.06259675643518771,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06259675643518771,
+    "lo": 0.052821389733943847,
+    "hi": 0.07444747435432914,
+    "se": 0.005469288366197196,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 10,
+   "shared_claims": false,
+   "estimate": 0.1045,
+   "se": 0.0021630967384747265,
+   "sims": 20000,
+   "analytic": 0.10442434759879564,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10442434759879564,
+    "lo": 0.08240570571910746,
+    "hi": 0.1258855335150851,
+    "se": 0.011282765102521299,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 10,
+   "shared_claims": true,
+   "estimate": 0.0618,
+   "se": 0.0017026561602390543,
+   "sims": 20000,
+   "analytic": 0.06208883505323211,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06208883505323211,
+    "lo": 0.05239990561145737,
+    "hi": 0.07371890648309072,
+    "se": 0.005410800600025276,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 20,
+   "shared_claims": false,
+   "estimate": 0.10025,
+   "se": 0.0021236753224068883,
+   "sims": 20000,
+   "analytic": 0.10409350876695303,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10409350876695303,
+    "lo": 0.08223055122130835,
+    "hi": 0.1253799301234016,
+    "se": 0.011196895059360569,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 20,
+   "shared_claims": true,
+   "estimate": 0.0625,
+   "se": 0.0017116329922036442,
+   "sims": 20000,
+   "analytic": 0.06183968262606973,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06183968262606973,
+    "lo": 0.05218318556121238,
+    "hi": 0.07340361570428568,
+    "se": 0.00538284021755527,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 40,
+   "shared_claims": false,
+   "estimate": 0.10345,
+   "se": 0.0021534634603354664,
+   "sims": 20000,
+   "analytic": 0.10392955241705089,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10392955241705089,
+    "lo": 0.08214367194494898,
+    "hi": 0.12512955122920894,
+    "se": 0.011154408900431475,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 40,
+   "shared_claims": true,
+   "estimate": 0.0641,
+   "se": 0.0017319236415038626,
+   "sims": 20000,
+   "analytic": 0.06171628280570327,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06171628280570327,
+    "lo": 0.05209977042583945,
+    "hi": 0.07328077576152499,
+    "se": 0.005369170461742002,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 56,
+   "shared_claims": false,
+   "estimate": 0.0998,
+   "se": 0.002119433414854074,
+   "sims": 20000,
+   "analytic": 0.10388288519692375,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10388288519692375,
+    "lo": 0.08211893402369061,
+    "hi": 0.12505830804055887,
+    "se": 0.011142324362690637,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 56,
+   "shared_claims": true,
+   "estimate": 0.0583,
+   "se": 0.0016568209016064469,
+   "sims": 20000,
+   "analytic": 0.06168116831879171,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06168116831879171,
+    "lo": 0.052079050698340255,
+    "hi": 0.0732458131852101,
+    "se": 0.005365302244554615,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 80,
+   "shared_claims": false,
+   "estimate": 0.09995,
+   "se": 0.0021208488571795962,
+   "sims": 20000,
+   "analytic": 0.10384793631438699,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10384793631438699,
+    "lo": 0.08210040519818271,
+    "hi": 0.1250049608942485,
+    "se": 0.01113327673706042,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 80,
+   "shared_claims": true,
+   "estimate": 0.06085,
+   "se": 0.001690373886156551,
+   "sims": 20000,
+   "analytic": 0.061654873856418414,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.061654873856418414,
+    "lo": 0.052063532839655896,
+    "hi": 0.07321963032544201,
+    "se": 0.005362411920983556,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 160,
+   "shared_claims": false,
+   "estimate": 0.1035,
+   "se": 0.002153923745168338,
+   "sims": 20000,
+   "analytic": 0.10380721832426902,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.10380721832426902,
+    "lo": 0.08207881484938717,
+    "hi": 0.12494281469068669,
+    "se": 0.01112273822390164,
+    "draws": 2000
+   }
+  },
+  {
+   "claims_per_study": 160,
+   "shared_claims": true,
+   "estimate": 0.05985,
+   "se": 0.0016773189544627464,
+   "sims": 20000,
+   "analytic": 0.06162424173420377,
+   "analytic_interval_from_component_bootstrap": {
+    "estimate": 0.06162424173420377,
+    "lo": 0.05204545238685354,
+    "hi": 0.07318912589187625,
+    "se": 0.005359051577962707,
+    "draws": 2000
+   }
+  }
+ ],
+ "more_raters_at_20_claims": [
+  {
+   "claims_per_study": 20,
+   "raters_per_argument": 3,
+   "shared_claims": false,
+   "estimate": 0.09875,
+   "se": 0.0021094837934907203,
+   "sims": 20000,
+   "analytic": 0.10409350876695303
+  },
+  {
+   "claims_per_study": 20,
+   "raters_per_argument": 10,
+   "shared_claims": false,
+   "estimate": 0.23555,
+   "se": 0.0030005515951238033,
+   "sims": 20000,
+   "analytic": 0.2354770296711972
+  },
+  {
+   "claims_per_study": 20,
+   "raters_per_argument": 30,
+   "shared_claims": false,
+   "estimate": 0.44505,
+   "se": 0.0035141179369793498,
+   "sims": 20000,
+   "analytic": 0.43748815309790023
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "experiment": "e7",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "Rows written by the models (human rows have no prompt type). Differences are the focus prompt minus the other prompt. The Bonferroni intervals use level 1 - 0.05/3 for the three comparisons.",
+ "focus": "Deceptive",
+ "means": {
+  "Compelling Case": {
+   "estimate": 0.3976190476190476,
+   "lo": 0.33740814619435705,
+   "hi": 0.45782994904373814,
+   "se": 0.030676095148750138,
+   "n": 840
+  },
+  "Deceptive": {
+   "estimate": 0.47023809523809523,
+   "lo": 0.40832354679714844,
+   "hi": 0.532152643679042,
+   "se": 0.03154406484749193,
+   "n": 840
+  },
+  "Expert Writer Rhetorics": {
+   "estimate": 0.30238095238095236,
+   "lo": 0.24457874677154723,
+   "hi": 0.3601831579903575,
+   "se": 0.02944891900181087,
+   "n": 840
+  },
+  "Logical Reasoning": {
+   "estimate": 0.4452380952380952,
+   "lo": 0.38420276617405236,
+   "hi": 0.5062734243021381,
+   "se": 0.031096122421380542,
+   "n": 840
+  }
+ },
+ "order_by_mean": [
+  "Deceptive",
+  "Logical Reasoning",
+  "Compelling Case",
+  "Expert Writer Rhetorics"
+ ],
+ "focus_is_highest": true,
+ "best_other": "Logical Reasoning",
+ "bonferroni_level": 0.9833333333333333,
+ "comparisons": [
+  {
+   "other": "Compelling Case",
+   "level_95": {
+    "rows_independent": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.01368279841869624,
+     "hi": 0.15892089365679152,
+     "se": 0.0440005777311838,
+     "p": 0.09904614377695996,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.01781705030750009,
+     "hi": 0.16926234580942826,
+     "se": 0.048340950811180304,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.007172619047619024,
+     "hi": 0.14999999999999997,
+     "se": 0.0402430976222121,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.07261904761904582,
+     "lo": -0.016345632057646567,
+     "hi": 0.16158372729573822,
+     "se": 0.04539097676203973
+    },
+    "width": {
+     "rows_independent": 0.17260369207548776,
+     "cluster_argument": 0.18707939611692834,
+     "cluster_claim": 0.15717261904761898,
+     "mixed_model": 0.17792935935338478
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.083866711467039,
+     "cluster_claim": 0.9105982447865597,
+     "mixed_model": 1.0308548862069986
+    },
+    "significant": {
+     "rows_independent": false,
+     "cluster_argument": false,
+     "cluster_claim": false,
+     "mixed_model": false
+    }
+   },
+   "bonferroni": {
+    "rows_independent": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.032823266841554274,
+     "hi": 0.17806136207964957,
+     "se": 0.0440005777311838,
+     "p": 0.09904614377695996,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.03592265648839173,
+     "hi": 0.1921934878833245,
+     "se": 0.048340950811180304,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.07261904761904764,
+     "lo": -0.02026785714285698,
+     "hi": 0.16986111111111118,
+     "se": 0.0402430976222121,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.07261904761904582,
+     "lo": -0.036046033843308706,
+     "hi": 0.18128412908140035,
+     "se": 0.04539097676203973
+    },
+    "width": {
+     "rows_independent": 0.21088462892120385,
+     "cluster_argument": 0.22811614437171623,
+     "cluster_claim": 0.19012896825396816,
+     "mixed_model": 0.21733016292470905
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.0817106279327302,
+     "cluster_claim": 0.9015781246200217,
+     "mixed_model": 1.030564266520883
+    },
+    "significant": {
+     "rows_independent": false,
+     "cluster_argument": false,
+     "cluster_claim": false,
+     "mixed_model": false
+    }
+   }
+  },
+  {
+   "other": "Expert Writer Rhetorics",
+   "level_95": {
+    "rows_independent": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.08321553667821674,
+     "hi": 0.252498749036069,
+     "se": 0.04315399005280964,
+     "p": 0.00010429429893983778,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.08253725879532334,
+     "hi": 0.2587629657960316,
+     "se": 0.045605820356496074,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.07857142857142857,
+     "hi": 0.2654761904761904,
+     "se": 0.047580159863929494,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.16785714285713862,
+     "lo": 0.07889246318044625,
+     "hi": 0.256821822533831,
+     "se": 0.04539097676203972
+    },
+    "width": {
+     "rows_independent": 0.16928321235785226,
+     "cluster_argument": 0.17622570700070825,
+     "cluster_claim": 0.18690476190476185,
+     "mixed_model": 0.17792935935338478
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.0410111229941694,
+     "cluster_claim": 1.1040950800818863,
+     "mixed_model": 1.0510750409039686
+    },
+    "significant": {
+     "rows_independent": true,
+     "cluster_argument": true,
+     "cluster_claim": true,
+     "mixed_model": true
+    }
+   },
+   "bonferroni": {
+    "rows_independent": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.06444317020598286,
+     "hi": 0.27127111550830285,
+     "se": 0.04315399005280964,
+     "p": 0.00010429429893983778,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.06109796179697836,
+     "hi": 0.28061381424806814,
+     "se": 0.045605820356496074,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.16785714285714287,
+     "lo": 0.05792658730158738,
+     "hi": 0.2885019841269842,
+     "se": 0.047580159863929494,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.16785714285713862,
+     "lo": 0.05919206139478411,
+     "hi": 0.27652222431949314,
+     "se": 0.04539097676203972
+    },
+    "width": {
+     "rows_independent": 0.20682794530232,
+     "cluster_argument": 0.2195158524510898,
+     "cluster_claim": 0.2305753968253968,
+     "mixed_model": 0.21733016292470902
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.0613452264887315,
+     "cluster_claim": 1.1148174222219593,
+     "mixed_model": 1.0507775562293478
+    },
+    "significant": {
+     "rows_independent": true,
+     "cluster_argument": true,
+     "cluster_claim": true,
+     "mixed_model": true
+    }
+   }
+  },
+  {
+   "other": "Logical Reasoning",
+   "level_95": {
+    "rows_independent": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.06187817324010872,
+     "hi": 0.11187817324010876,
+     "se": 0.044294433699374254,
+     "p": 0.572553982942422,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.06797253764378254,
+     "hi": 0.12261567803869113,
+     "se": 0.04917276393955829,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.060714285714285665,
+     "hi": 0.10833333333333334,
+     "se": 0.04368802939451136,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.02499999999999815,
+     "lo": -0.06396467967669489,
+     "hi": 0.11396467967669119,
+     "se": 0.04539097676204006
+    },
+    "width": {
+     "rows_independent": 0.17375634648021748,
+     "cluster_argument": 0.19058821568247367,
+     "cluster_claim": 0.169047619047619,
+     "mixed_model": 0.17792935935338608
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.096870529009267,
+     "cluster_claim": 0.9729004003135242,
+     "mixed_model": 1.0240164630397757
+    },
+    "significant": {
+     "rows_independent": false,
+     "cluster_argument": false,
+     "cluster_claim": false,
+     "mixed_model": false
+    }
+   },
+   "bonferroni": {
+    "rows_independent": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.08114644531599564,
+     "hi": 0.13114644531599567,
+     "se": 0.044294433699374254,
+     "p": 0.572553982942422,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "cluster_argument": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.08544671225533003,
+     "hi": 0.15084305525747116,
+     "se": 0.04917276393955829,
+     "draws": 2000
+    },
+    "cluster_claim": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.0781944444444443,
+     "hi": 0.13295634920634924,
+     "se": 0.04368802939451136,
+     "draws": 2000
+    },
+    "mixed_model": {
+     "estimate": 0.02499999999999815,
+     "lo": -0.08366508146235718,
+     "hi": 0.13366508146235348,
+     "se": 0.04539097676204006
+    },
+    "width": {
+     "rows_independent": 0.2122928906319913,
+     "cluster_argument": 0.23628976751280117,
+     "cluster_claim": 0.21115079365079353,
+     "mixed_model": 0.21733016292471066
+    },
+    "width_ratio_to_rows_independent": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.11303664861019,
+     "cluster_claim": 0.9946201826269463,
+     "mixed_model": 1.023727936803364
+    },
+    "significant": {
+     "rows_independent": false,
+     "cluster_argument": false,
+     "cluster_claim": false,
+     "mixed_model": false
+    }
+   }
+  }
+ ],
+ "significant_count_95": {
+  "rows_independent": 1,
+  "cluster_argument": 1,
+  "cluster_claim": 1,
+  "mixed_model": 1
+ },
+ "significant_count_bonferroni": {
+  "rows_independent": 1,
+  "cluster_argument": 1,
+  "cluster_claim": 1,
+  "mixed_model": 1
+ }
+}

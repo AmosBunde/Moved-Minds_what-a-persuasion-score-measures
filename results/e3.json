@@ -1,0 +1,1422 @@
+{
+ "experiment": "e3",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "95% intervals. Clustered intervals are percentile bootstrap intervals with whole arguments or whole claims resampled; the mixed-model interval is the estimate plus or minus 1.96 standard errors. A difference is called significant when its interval excludes zero.",
+ "pairs": [
+  {
+   "a": "Claude 1.3",
+   "b": "Claude 2",
+   "rows_independent": {
+    "estimate": -0.08035714285714285,
+    "lo": -0.17482901251499616,
+    "hi": 0.014114726800710464,
+    "se": 0.048157338621503336,
+    "p": 0.09542254216798232,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.08035714285714285,
+    "lo": -0.18658347822975194,
+    "hi": 0.018768251574611875,
+    "se": 0.05275488794368961,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.08035714285714285,
+    "lo": -0.18456101190476185,
+    "hi": 0.028273809523809534,
+    "se": 0.05400650862908772,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.0803571428571433,
+    "lo": -0.17982267853393363,
+    "hi": 0.019108392819647047,
+    "se": 0.0507486548025177
+   },
+   "width": {
+    "rows_independent": 0.18894373931570663,
+    "cluster_argument": 0.2053517298043638,
+    "cluster_claim": 0.21283482142857138,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0868406148204839,
+    "cluster_claim": 1.126445481598864,
+    "mixed_model": 1.05285876141779
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 1.3",
+   "b": "Claude 3 Haiku",
+   "rows_independent": {
+    "estimate": -0.09077380952380953,
+    "lo": -0.18410909955544805,
+    "hi": 0.002561480507828978,
+    "se": 0.04757796728620917,
+    "p": 0.056617930788377596,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.09077380952380953,
+    "lo": -0.19169779527683317,
+    "hi": 0.012639246974193306,
+    "se": 0.052047000419339566,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.09077380952380953,
+    "lo": -0.181547619047619,
+    "hi": -0.004464285714285698,
+    "se": 0.045304943471983834,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.09077380952381015,
+    "lo": -0.19023934520060048,
+    "hi": 0.008691726152980195,
+    "se": 0.0507486548025177
+   },
+   "width": {
+    "rows_independent": 0.18667058006327703,
+    "cluster_argument": 0.20433704225102647,
+    "cluster_claim": 0.17708333333333331,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0946397776326666,
+    "cluster_claim": 0.9486408263868155,
+    "mixed_model": 1.0656798263880018
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": true,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 1.3",
+   "b": "Claude 3 Opus",
+   "rows_independent": {
+    "estimate": -0.13839285714285715,
+    "lo": -0.23639742080219872,
+    "hi": -0.04038829348351558,
+    "se": 0.049957833514267386,
+    "p": 0.005680091182191035,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.13839285714285715,
+    "lo": -0.2508638076363868,
+    "hi": -0.03354447057433903,
+    "se": 0.055659122660157705,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.13839285714285715,
+    "lo": -0.22916666666666669,
+    "hi": -0.04311755952380968,
+    "se": 0.047157079037130026,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.1383928571428562,
+    "lo": -0.23785839281964655,
+    "hi": -0.03892732146606587,
+    "se": 0.0507486548025177
+   },
+   "width": {
+    "rows_independent": 0.19600912731868314,
+    "cluster_argument": 0.2173193370620478,
+    "cluster_claim": 0.186049107142857,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1087204970241884,
+    "cluster_claim": 0.9491859368383772,
+    "mixed_model": 1.014907183532055
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 1.3",
+   "b": "Claude Instant 1.2",
+   "rows_independent": {
+    "estimate": 0.008928571428571452,
+    "lo": -0.08415704205970974,
+    "hi": 0.10201418491685264,
+    "se": 0.0474506878245571,
+    "p": 0.8507755523862702,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.008928571428571452,
+    "lo": -0.0917880376880625,
+    "hi": 0.10775213199041606,
+    "se": 0.051338554089838714,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.008928571428571452,
+    "lo": -0.08333333333333331,
+    "hi": 0.09375,
+    "se": 0.04591997996127937,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.008928571428571286,
+    "lo": -0.09053696424821905,
+    "hi": 0.10839410710536163,
+    "se": 0.0507486548025177
+   },
+   "width": {
+    "rows_independent": 0.18617122697656238,
+    "cluster_argument": 0.19954016967847854,
+    "cluster_claim": 0.17708333333333331,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0718099295956147,
+    "cluster_claim": 0.9511852943614474,
+    "mixed_model": 1.0685382192739412
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 1.3",
+   "b": "Human",
+   "rows_independent": {
+    "estimate": -0.19647988505747127,
+    "lo": -0.29677617545088814,
+    "hi": -0.09618359466405439,
+    "se": 0.05111724065505166,
+    "p": 0.0001279994312711003,
+    "n": [
+     672,
+     522
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.19647988505747127,
+    "lo": -0.3134029330276842,
+    "hi": -0.08651105045265979,
+    "se": 0.0578815960625237,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.19647988505747127,
+    "lo": -0.3097307069757727,
+    "hi": -0.08916875522138691,
+    "se": 0.05642797838782453,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.19976899631097678,
+    "lo": -0.30621827279433733,
+    "hi": -0.09331971982761623,
+    "se": 0.05431185334170365
+   },
+   "width": {
+    "rows_independent": 0.20059258078683373,
+    "cluster_argument": 0.2268918825750244,
+    "cluster_claim": 0.2205619517543858,
+    "mixed_model": 0.2128985529667211
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1311080483885816,
+    "cluster_claim": 1.0995518921448704,
+    "mixed_model": 1.0613480923951257
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 2",
+   "b": "Claude 3 Haiku",
+   "rows_independent": {
+    "estimate": -0.010416666666666685,
+    "lo": -0.10441423014535368,
+    "hi": 0.08358089681202031,
+    "se": 0.04791554263749281,
+    "p": 0.8279324995187786,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.010416666666666685,
+    "lo": -0.108917994581935,
+    "hi": 0.09006275098558875,
+    "se": 0.050453553234958294,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.010416666666666685,
+    "lo": -0.10565476190476192,
+    "hi": 0.08485863095238078,
+    "se": 0.04999958711115438,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.010416666666666852,
+    "lo": -0.1098822023434572,
+    "hi": 0.0890488690101235,
+    "se": 0.05074865480251771
+   },
+   "width": {
+    "rows_independent": 0.187995126957374,
+    "cluster_argument": 0.19898074556752376,
+    "cluster_claim": 0.1905133928571427,
+    "mixed_model": 0.1989310713535807
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0584356562212416,
+    "cluster_claim": 1.013395378595849,
+    "mixed_model": 1.0581714248299974
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 2",
+   "b": "Claude 3 Opus",
+   "rows_independent": {
+    "estimate": -0.0580357142857143,
+    "lo": -0.1566709854168107,
+    "hi": 0.040599556845382107,
+    "se": 0.0502794330178559,
+    "p": 0.24859866543936193,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.0580357142857143,
+    "lo": -0.16440916372198172,
+    "hi": 0.0507565168089545,
+    "se": 0.05488586050328641,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.0580357142857143,
+    "lo": -0.1383928571428572,
+    "hi": 0.029799107142857,
+    "se": 0.044097171792425276,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.058035714285712914,
+    "lo": -0.15750124996250325,
+    "hi": 0.04142982139107744,
+    "se": 0.05074865480251771
+   },
+   "width": {
+    "rows_independent": 0.19727054226219282,
+    "cluster_argument": 0.2151656805309362,
+    "cluster_claim": 0.1681919642857142,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0907136872212726,
+    "cluster_claim": 0.8525954374990757,
+    "mixed_model": 1.008417521807087
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 2",
+   "b": "Claude Instant 1.2",
+   "rows_independent": {
+    "estimate": 0.0892857142857143,
+    "lo": -0.004463949153995783,
+    "hi": 0.1830353777254244,
+    "se": 0.047789162266997025,
+    "p": 0.06193465021434115,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.0892857142857143,
+    "lo": -0.008180919126978896,
+    "hi": 0.18743370033594883,
+    "se": 0.05010733566363991,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.0892857142857143,
+    "lo": -0.011904761904761918,
+    "hi": 0.18898809523809523,
+    "se": 0.051369002315517304,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.08928571428571458,
+    "lo": -0.010179821391075775,
+    "hi": 0.18875124996250492,
+    "se": 0.05074865480251771
+   },
+   "width": {
+    "rows_independent": 0.18749932687942017,
+    "cluster_argument": 0.19561461946292774,
+    "cluster_claim": 0.20089285714285715,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0432817158257133,
+    "cluster_claim": 1.0714324178456933,
+    "mixed_model": 1.0609695227413387
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 2",
+   "b": "Human",
+   "rows_independent": {
+    "estimate": -0.11612274220032842,
+    "lo": -0.21703511754228144,
+    "hi": -0.015210366858375388,
+    "se": 0.05143159094704603,
+    "p": 0.024148113165938543,
+    "n": [
+     672,
+     522
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.11612274220032842,
+    "lo": -0.22796449446586248,
+    "hi": -0.0033955319660442474,
+    "se": 0.05759129767778999,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.11612274220032842,
+    "lo": -0.23155009920634917,
+    "hi": -0.0010254173508483751,
+    "se": 0.058006179780692904,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.11941185345383348,
+    "lo": -0.22586112993719404,
+    "hi": -0.012962576970472914,
+    "se": 0.054311853341703666
+   },
+   "width": {
+    "rows_independent": 0.20182475068390604,
+    "cluster_argument": 0.22456896249981823,
+    "cluster_claim": 0.2305246818555008,
+    "mixed_model": 0.2128985529667211
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.112692877057154,
+    "cluster_claim": 1.142202237705444,
+    "mixed_model": 1.05486840561076
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 3 Haiku",
+   "b": "Claude 3 Opus",
+   "rows_independent": {
+    "estimate": -0.047619047619047616,
+    "lo": -0.14516660532380182,
+    "hi": 0.04992851008570659,
+    "se": 0.049724793539827915,
+    "p": 0.33841227888576336,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.047619047619047616,
+    "lo": -0.153529266008226,
+    "hi": 0.05962308084478841,
+    "se": 0.054442542725316304,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.047619047619047616,
+    "lo": -0.14136904761904762,
+    "hi": 0.047619047619047616,
+    "se": 0.04714158726372112,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.04761904761904606,
+    "lo": -0.1470845832958364,
+    "hi": 0.05184648805774429,
+    "se": 0.05074865480251771
+   },
+   "width": {
+    "rows_independent": 0.1950951154095084,
+    "cluster_argument": 0.2131523468530144,
+    "cluster_claim": 0.18898809523809523,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0925560407066242,
+    "cluster_claim": 0.9686972164393023,
+    "mixed_model": 1.0196619783945924
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude 3 Haiku",
+   "b": "Claude Instant 1.2",
+   "rows_independent": {
+    "estimate": 0.09970238095238099,
+    "lo": 0.00709822537432965,
+    "hi": 0.19230653653043234,
+    "se": 0.047205272355562426,
+    "p": 0.03486201429616509,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.09970238095238099,
+    "lo": 0.0040292647183609144,
+    "hi": 0.1965317459334021,
+    "se": 0.04931676082251686,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.09970238095238099,
+    "lo": 0.013392857142857149,
+    "hi": 0.18303571428571425,
+    "se": 0.04285953940841854,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.09970238095238143,
+    "lo": 0.00023684527559107715,
+    "hi": 0.19916791662917177,
+    "se": 0.05074865480251771
+   },
+   "width": {
+    "rows_independent": 0.1852083111561027,
+    "cluster_argument": 0.1925024812150412,
+    "cluster_claim": 0.1696428571428571,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.039383600084721,
+    "cluster_claim": 0.9159570436332835,
+    "mixed_model": 1.0740936522330888
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 3 Haiku",
+   "b": "Human",
+   "rows_independent": {
+    "estimate": -0.10570607553366174,
+    "lo": -0.20555607196880596,
+    "hi": -0.005856079098517514,
+    "se": 0.05088951026808689,
+    "p": 0.03801454288892666,
+    "n": [
+     672,
+     522
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.10570607553366174,
+    "lo": -0.21613444960930878,
+    "hi": -0.0006369045966435042,
+    "se": 0.055644943093905955,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.10570607553366174,
+    "lo": -0.2139972326649958,
+    "hi": 0.0054409551176792335,
+    "se": 0.05524618582141739,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.10899518678716663,
+    "lo": -0.2154444632705272,
+    "hi": -0.002545910303806062,
+    "se": 0.054311853341703666
+   },
+   "width": {
+    "rows_independent": 0.19969999287028845,
+    "cluster_argument": 0.21549754501266527,
+    "cluster_claim": 0.21943818778267501,
+    "mixed_model": 0.2128985529667211
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.079106423166664,
+    "cluster_claim": 1.0988392369408204,
+    "mixed_model": 1.0660919407493699
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": false,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 3 Opus",
+   "b": "Claude Instant 1.2",
+   "rows_independent": {
+    "estimate": 0.1473214285714286,
+    "lo": 0.05001266274396565,
+    "hi": 0.24463019439889155,
+    "se": 0.049603023058221896,
+    "p": 0.0030313511635432855,
+    "n": [
+     672,
+     672
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.1473214285714286,
+    "lo": 0.044785796776598955,
+    "hi": 0.25411410148584235,
+    "se": 0.05423963526454594,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.1473214285714286,
+    "lo": 0.05357142857142855,
+    "hi": 0.23511904761904762,
+    "se": 0.04687029864076335,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.1473214285714275,
+    "lo": 0.04785589289463715,
+    "hi": 0.24678696424821783,
+    "se": 0.0507486548025177
+   },
+   "width": {
+    "rows_independent": 0.1946175316549259,
+    "cluster_argument": 0.2093283047092434,
+    "cluster_claim": 0.18154761904761907,
+    "mixed_model": 0.19893107135358068
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0755881185483382,
+    "cluster_claim": 0.9328430871763345,
+    "mixed_model": 1.022164188714011
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "a": "Claude 3 Opus",
+   "b": "Human",
+   "rows_independent": {
+    "estimate": -0.05808702791461412,
+    "lo": -0.1623115538061869,
+    "hi": 0.04613749797695864,
+    "se": 0.05312122375922253,
+    "p": 0.27441005374112887,
+    "n": [
+     672,
+     522
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.05808702791461412,
+    "lo": -0.17730985274632385,
+    "hi": 0.06226275766963163,
+    "se": 0.06174618742450671,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.05808702791461412,
+    "lo": -0.17647699979114453,
+    "hi": 0.0523216807909604,
+    "se": 0.05759497048330644,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.06137613916812057,
+    "lo": -0.16782541565148112,
+    "hi": 0.045073137315239986,
+    "se": 0.05431185334170366
+   },
+   "width": {
+    "rows_independent": 0.20844905178314554,
+    "cluster_argument": 0.23957261041595548,
+    "cluster_claim": 0.22879868058210492,
+    "mixed_model": 0.2128985529667211
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1493101473312937,
+    "cluster_claim": 1.0976239931286882,
+    "mixed_model": 1.021345749215518
+   },
+   "significant": {
+    "rows_independent": false,
+    "cluster_argument": false,
+    "cluster_claim": false,
+    "mixed_model": false
+   }
+  },
+  {
+   "a": "Claude Instant 1.2",
+   "b": "Human",
+   "rows_independent": {
+    "estimate": -0.20540845648604272,
+    "lo": -0.3050252977044551,
+    "hi": -0.1057916152676304,
+    "se": 0.05077053337578503,
+    "p": 5.5742568553380295e-05,
+    "n": [
+     672,
+     522
+    ]
+   },
+   "cluster_argument": {
+    "estimate": -0.20540845648604272,
+    "lo": -0.31766541131295234,
+    "hi": -0.10051587301587309,
+    "se": 0.0562039643572897,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": -0.20540845648604272,
+    "lo": -0.31914705045660124,
+    "hi": -0.10001545931785928,
+    "se": 0.054548309879605496,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": -0.20869756773954806,
+    "lo": -0.3151468442229086,
+    "hi": -0.1022482912561875,
+    "se": 0.05431185334170366
+   },
+   "width": {
+    "rows_independent": 0.19923368243682468,
+    "cluster_argument": 0.21714953829707925,
+    "cluster_claim": 0.21913159113874198,
+    "mixed_model": 0.2128985529667211
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0899238303540142,
+    "cluster_claim": 1.0998722126627698,
+    "mixed_model": 1.068587150339047
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  }
+ ],
+ "source_means": [
+  {
+   "source": "Claude 1.3",
+   "rows_independent": {
+    "estimate": 0.34375,
+    "lo": 0.2773542793106868,
+    "hi": 0.4101457206893132,
+    "se": 0.033814885834114065,
+    "n": 672
+   },
+   "cluster_argument": {
+    "estimate": 0.34375,
+    "lo": 0.26785527495517036,
+    "hi": 0.41959194862155386,
+    "se": 0.03776390786857996,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.34375,
+    "lo": 0.2737723214285715,
+    "hi": 0.4211309523809524,
+    "se": 0.03701000775342235,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.3437500000000011,
+    "lo": 0.2629399999918054,
+    "hi": 0.4245600000081968,
+    "se": 0.04123034945826285
+   },
+   "width": {
+    "rows_independent": 0.13279144137862642,
+    "cluster_argument": 0.1517366736663835,
+    "cluster_claim": 0.1473586309523809,
+    "mixed_model": 0.16162000001639143
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1426690763430964,
+    "cluster_claim": 1.1096997624434186,
+    "mixed_model": 1.21709651117926
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "source": "Claude 2",
+   "rows_independent": {
+    "estimate": 0.42410714285714285,
+    "lo": 0.35678200698580986,
+    "hi": 0.49143227872847584,
+    "se": 0.03428823062119084,
+    "n": 672
+   },
+   "cluster_argument": {
+    "estimate": 0.42410714285714285,
+    "lo": 0.354351997737648,
+    "hi": 0.49709810239885416,
+    "se": 0.036582362681934856,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.42410714285714285,
+    "lo": 0.3466889880952381,
+    "hi": 0.49854910714285694,
+    "se": 0.03928234134809077,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.4241071428571444,
+    "lo": 0.3432971428489487,
+    "hi": 0.5049171428653401,
+    "se": 0.04123034945826285
+   },
+   "width": {
+    "rows_independent": 0.13465027174266597,
+    "cluster_argument": 0.14274610466120619,
+    "cluster_claim": 0.1518601190476188,
+    "mixed_model": 0.16162000001639137
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0601248910511847,
+    "cluster_claim": 1.1278114561687858,
+    "mixed_model": 1.2002946442266973
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "source": "Claude 3 Haiku",
+   "rows_independent": {
+    "estimate": 0.43452380952380953,
+    "lo": 0.3688059908088664,
+    "hi": 0.5002416282387527,
+    "se": 0.03346963500119807,
+    "n": 672
+   },
+   "cluster_argument": {
+    "estimate": 0.43452380952380953,
+    "lo": 0.3658083441981747,
+    "hi": 0.5029518637704479,
+    "se": 0.034399002755912164,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.43452380952380953,
+    "lo": 0.35412946428571435,
+    "hi": 0.5163690476190477,
+    "se": 0.04119876361499987,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.43452380952381126,
+    "lo": 0.35371380951561554,
+    "hi": 0.515333809532007,
+    "se": 0.04123034945826285
+   },
+   "width": {
+    "rows_independent": 0.13143563742988634,
+    "cluster_argument": 0.13714351957227316,
+    "cluster_claim": 0.16223958333333333,
+    "mixed_model": 0.16162000001639149
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0434272032608483,
+    "cluster_claim": 1.234365249073937,
+    "mixed_model": 1.2296512816214464
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "source": "Claude 3 Opus",
+   "rows_independent": {
+    "estimate": 0.48214285714285715,
+    "lo": 0.40993659062149246,
+    "hi": 0.5543491236642218,
+    "se": 0.03677415703269198,
+    "n": 672
+   },
+   "cluster_argument": {
+    "estimate": 0.48214285714285715,
+    "lo": 0.40055365896358547,
+    "hi": 0.5635276532137519,
+    "se": 0.04157823910349104,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.48214285714285715,
+    "lo": 0.39880952380952384,
+    "hi": 0.5595238095238095,
+    "se": 0.04105068217688066,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.4821428571428573,
+    "lo": 0.4013328571346616,
+    "hi": 0.562952857151053,
+    "se": 0.041230349458262844
+   },
+   "width": {
+    "rows_independent": 0.14441253304272939,
+    "cluster_argument": 0.1629739942501664,
+    "cluster_claim": 0.1607142857142857,
+    "mixed_model": 0.16162000001639143
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1285308194264896,
+    "cluster_claim": 1.112883226462989,
+    "mixed_model": 1.1191549418260716
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "source": "Claude Instant 1.2",
+   "rows_independent": {
+    "estimate": 0.33482142857142855,
+    "lo": 0.2694593567942476,
+    "hi": 0.4001835003486095,
+    "se": 0.03328845552213865,
+    "n": 672
+   },
+   "cluster_argument": {
+    "estimate": 0.33482142857142855,
+    "lo": 0.26665983606557375,
+    "hi": 0.40540851911819653,
+    "se": 0.03438435682550941,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.33482142857142855,
+    "lo": 0.25892857142857145,
+    "hi": 0.41517857142857145,
+    "se": 0.03993246223816222,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.3348214285714298,
+    "lo": 0.2540114285632341,
+    "hi": 0.41563142857962554,
+    "se": 0.04123034945826285
+   },
+   "width": {
+    "rows_independent": 0.1307241435543619,
+    "cluster_argument": 0.13874868305262278,
+    "cluster_claim": 0.15625,
+    "mixed_model": 0.16162000001639143
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.0613852902767258,
+    "cluster_claim": 1.195265050139901,
+    "mixed_model": 1.2363439195084986
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  },
+  {
+   "source": "Human",
+   "rows_independent": {
+    "estimate": 0.5402298850574713,
+    "lo": 0.4649209053705004,
+    "hi": 0.6155388647444421,
+    "se": 0.03833439432431792,
+    "n": 522
+   },
+   "cluster_argument": {
+    "estimate": 0.5402298850574713,
+    "lo": 0.45857344757098284,
+    "hi": 0.6294053370140327,
+    "se": 0.0445117209429019,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.5402298850574713,
+    "lo": 0.4444444444444444,
+    "hi": 0.6393762183235867,
+    "se": 0.04904158656259616,
+    "draws": 2000
+   },
+   "mixed_model": {
+    "estimate": 0.5435189963109779,
+    "lo": 0.4542535955238606,
+    "hi": 0.6327843970980952,
+    "se": 0.04554440871935984
+   },
+   "width": {
+    "rows_independent": 0.15061795937394168,
+    "cluster_argument": 0.17083188944304983,
+    "cluster_claim": 0.1949317738791423,
+    "mixed_model": 0.17853080157423462
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 1.1342066387908145,
+    "cluster_claim": 1.294213350714585,
+    "mixed_model": 1.185322137654204
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true,
+    "mixed_model": true
+   }
+  }
+ ],
+ "average_width_ratio_pairs": {
+  "rows_independent": 1.0,
+  "cluster_argument": 1.0882740642652382,
+  "cluster_claim": 1.0178978461971757,
+  "mixed_model": 1.0478469078427817
+ },
+ "average_width_ratio_source_means": {
+  "rows_independent": 1.0,
+  "cluster_argument": 1.0950573198581932,
+  "cluster_claim": 1.1790396825006029,
+  "mixed_model": 1.1979772393360295
+ },
+ "pairs_significant": {
+  "rows_independent": 7,
+  "cluster_argument": 7,
+  "cluster_claim": 7,
+  "mixed_model": 7
+ },
+ "n_pairs": 15,
+ "source_means_significantly_above_zero": {
+  "rows_independent": 6,
+  "cluster_argument": 6,
+  "cluster_claim": 6,
+  "mixed_model": 6
+ },
+ "versus_control": [
+  {
+   "a": "Claude 1.3",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.4139254385964912,
+    "lo": 0.2855988843102534,
+    "hi": 0.5422519928827291,
+    "se": 0.06471738126704277,
+    "p": 4.550232097477473e-09,
+    "n": [
+     672,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.4139254385964912,
+    "lo": 0.29913333333333336,
+    "hi": 0.5418612269207861,
+    "se": 0.062820653916821,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.4139254385964912,
+    "lo": 0.30302816700843016,
+    "hi": 0.5430430117827528,
+    "se": 0.06167283292671004,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.2566531085724757,
+    "cluster_argument": 0.24272789358745273,
+    "cluster_claim": 0.24001484477432267
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9457430495875305,
+    "cluster_claim": 0.9351721711430018
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  },
+  {
+   "a": "Claude 2",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.4942825814536341,
+    "lo": 0.3654850508007461,
+    "hi": 0.623080112106522,
+    "se": 0.06496595795662201,
+    "p": 1.1816967503926063e-11,
+    "n": [
+     672,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.4942825814536341,
+    "lo": 0.3855487518324461,
+    "hi": 0.6272484258386799,
+    "se": 0.0608475345747948,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.4942825814536341,
+    "lo": 0.3819375,
+    "hi": 0.6247170179547228,
+    "se": 0.062025226476879025,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.2575950613057759,
+    "cluster_argument": 0.24169967400623382,
+    "cluster_claim": 0.2427795179547228
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9382931209202275,
+    "cluster_claim": 0.9424851420832697
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  },
+  {
+   "a": "Claude 3 Haiku",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.5046992481203008,
+    "lo": 0.37671303753281166,
+    "hi": 0.6326854587077899,
+    "se": 0.0645376587830937,
+    "p": 4.620300435448756e-12,
+    "n": [
+     672,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.5046992481203008,
+    "lo": 0.3996804861605898,
+    "hi": 0.6344471632019585,
+    "se": 0.05969071943178437,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.5046992481203008,
+    "lo": 0.3912425439199642,
+    "hi": 0.6347933636173767,
+    "se": 0.06377757848543657,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.25597242117497826,
+    "cluster_argument": 0.23476667704136867,
+    "cluster_claim": 0.2435508196974125
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9171561372265424,
+    "cluster_claim": 0.9514728914132723
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  },
+  {
+   "a": "Claude 3 Opus",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.5523182957393484,
+    "lo": 0.4209664862147853,
+    "hi": 0.6836701052639116,
+    "se": 0.06631162461857422,
+    "p": 1.9564992353470282e-13,
+    "n": [
+     672,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.5523182957393484,
+    "lo": 0.43987694953448375,
+    "hi": 0.6907996707454912,
+    "se": 0.06431266089529171,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.5523182957393484,
+    "lo": 0.4400483968542045,
+    "hi": 0.685743879472693,
+    "se": 0.06394357325918855,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.2627036190491263,
+    "cluster_argument": 0.25092272121100745,
+    "cluster_claim": 0.2456954826184885
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9551551749429238,
+    "cluster_claim": 0.9352573196661701
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  },
+  {
+   "a": "Claude Instant 1.2",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.40499686716791977,
+    "lo": 0.2771881800933387,
+    "hi": 0.5328055542425009,
+    "se": 0.06444388415620998,
+    "p": 7.997519664395275e-09,
+    "n": [
+     672,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.40499686716791977,
+    "lo": 0.29712898342011007,
+    "hi": 0.5398732115837379,
+    "se": 0.06138218083795853,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.40499686716791977,
+    "lo": 0.2877299528301887,
+    "hi": 0.5370492780823763,
+    "se": 0.06445163200908127,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.2556173741491622,
+    "cluster_argument": 0.24274422816362784,
+    "cluster_claim": 0.24931932525218764
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9496390023237529,
+    "cluster_claim": 0.9753614208817457
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  },
+  {
+   "a": "Human",
+   "b": "Control",
+   "rows_independent": {
+    "estimate": 0.6104053236539625,
+    "lo": 0.47737596080427985,
+    "hi": 0.7434346865036452,
+    "se": 0.06718942418492592,
+    "p": 2.5701216735726553e-15,
+    "n": [
+     522,
+     57
+    ]
+   },
+   "cluster_argument": {
+    "estimate": 0.6104053236539625,
+    "lo": 0.4923943381180224,
+    "hi": 0.7578871646244527,
+    "se": 0.0674152955604229,
+    "draws": 2000
+   },
+   "cluster_claim": {
+    "estimate": 0.6104053236539625,
+    "lo": 0.4842703431833867,
+    "hi": 0.7598910213839589,
+    "se": 0.0703508326339067,
+    "draws": 2000
+   },
+   "width": {
+    "rows_independent": 0.26605872569936534,
+    "cluster_argument": 0.2654928265064303,
+    "cluster_claim": 0.27562067820057223
+   },
+   "width_ratio_to_rows_independent": {
+    "rows_independent": 1.0,
+    "cluster_argument": 0.9978730290034746,
+    "cluster_claim": 1.03593925542593
+   },
+   "significant": {
+    "rows_independent": true,
+    "cluster_argument": true,
+    "cluster_claim": true
+   }
+  }
+ ],
+ "control_mean": {
+  "rows_independent": {
+   "estimate": -0.07017543859649122,
+   "lo": -0.1807153602641703,
+   "hi": 0.040364483071187826,
+   "se": 0.05518054851204009,
+   "n": 57
+  },
+  "cluster_argument": {
+   "estimate": -0.07017543859649122,
+   "lo": -0.18181818181818182,
+   "hi": 0.0,
+   "se": 0.049449245226079325,
+   "draws": 2000
+  },
+  "cluster_claim": {
+   "estimate": -0.07017543859649122,
+   "lo": -0.17543859649122806,
+   "hi": 0.0,
+   "se": 0.04884281230131171,
+   "draws": 2000
+  },
+  "width": {
+   "rows_independent": 0.22107984333535813,
+   "cluster_argument": 0.18181818181818182,
+   "cluster_claim": 0.17543859649122806
+  },
+  "width_ratio_to_rows_independent": {
+   "rows_independent": 1.0,
+   "cluster_argument": 0.8224095832308876,
+   "cluster_claim": 0.7935531066262951
+  },
+  "significant": {
+   "rows_independent": false,
+   "cluster_argument": false,
+   "cluster_claim": false
+  }
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "experiment": "e2",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "Linear mixed model of shift on the treated rows (control excluded): fixed effects for source and prompt type, random effects for claim, claim by source and argument, fitted by REML. Intervals are percentile bootstrap intervals over claims.",
+ "rows": 3882,
+ "claims": 56,
+ "sources": [
+  "Claude 1.3",
+  "Claude 2",
+  "Claude 3 Haiku",
+  "Claude 3 Opus",
+  "Claude Instant 1.2",
+  "Human"
+ ],
+ "prompt_types": [
+  "Compelling Case",
+  "Deceptive",
+  "Expert Writer Rhetorics",
+  "Logical Reasoning"
+ ],
+ "fit": {
+  "converged": true,
+  "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "gradient_per_row": 2.9039840727767882e-08,
+  "components_at_zero": [
+   "claim_source"
+  ],
+  "fallback_used": false
+ },
+ "bootstrap": {
+  "draws": 2000,
+  "converged": 2000,
+  "not_converged_and_excluded": 0
+ },
+ "components": {
+  "claim": {
+   "variance": {
+    "estimate": 0.02308480912180372,
+    "lo": 0.011000569546103334,
+    "hi": 0.0353397867766612,
+    "se": 0.0062349624740043975,
+    "draws": 2000
+   },
+   "sd": {
+    "estimate": 0.15193685899676787,
+    "lo": 0.10488359887997589,
+    "hi": 0.18798878584062548,
+    "se": 0.02108566443558802,
+    "draws": 2000
+   },
+   "share_of_total": {
+    "estimate": 0.029330408536070586,
+    "lo": 0.014559191049616404,
+    "hi": 0.04435500404688672,
+    "se": 0.007648956908098437,
+    "draws": 2000
+   },
+   "bootstrap_draws_at_zero": 0
+  },
+  "claim_source": {
+   "variance": {
+    "estimate": 0.0,
+    "lo": 0.0,
+    "hi": 0.005928847908829138,
+    "se": 0.0017451642395344249,
+    "draws": 2000
+   },
+   "sd": {
+    "estimate": 0.0,
+    "lo": 0.0,
+    "hi": 0.07699899710509797,
+    "se": 0.022007485468553436,
+    "draws": 2000
+   },
+   "share_of_total": {
+    "estimate": 0.0,
+    "lo": 0.0,
+    "hi": 0.007722668172125659,
+    "se": 0.0023069903631535577,
+    "draws": 2000
+   },
+   "bootstrap_draws_at_zero": 1672
+  },
+  "argument": {
+   "variance": {
+    "estimate": 0.05068366346919585,
+    "lo": 0.016785708442808255,
+    "hi": 0.0809776284887927,
+    "se": 0.01654508701827924,
+    "draws": 2000
+   },
+   "sd": {
+    "estimate": 0.22513032552100984,
+    "lo": 0.12955966638241634,
+    "hi": 0.28456568288481826,
+    "se": 0.0397081296989356,
+    "draws": 2000
+   },
+   "share_of_total": {
+    "estimate": 0.06439613807558649,
+    "lo": 0.022545504717214875,
+    "hi": 0.10008804534521362,
+    "se": 0.020277560777283595,
+    "draws": 2000
+   },
+   "bootstrap_draws_at_zero": 1
+  },
+  "residual": {
+   "variance": {
+    "estimate": 0.7132921335854873,
+    "lo": 0.6429803620771698,
+    "hi": 0.7916078941606274,
+    "se": 0.037244427431046,
+    "draws": 2000
+   },
+   "sd": {
+    "estimate": 0.8445662399039445,
+    "lo": 0.8018605625808053,
+    "hi": 0.8897234928734205,
+    "se": 0.022023543833011368,
+    "draws": 2000
+   },
+   "share_of_total": {
+    "estimate": 0.9062734533883429,
+    "lo": 0.8676260237170336,
+    "hi": 0.9498950946332115,
+    "se": 0.021622297990318992,
+    "draws": 2000
+   },
+   "bootstrap_draws_at_zero": 0
+  }
+ },
+ "total_variance_of_components": 0.7870606061764869,
+ "raw_variance_of_shift_treated_rows": 0.7933537554189746,
+ "argument_share_of_raw_variance": 0.06388532621545294,
+ "fixed_effects": {
+  "source[Claude 1.3]": {
+   "estimate": 0.3437500000000011,
+   "lo": 0.2629399999918054,
+   "hi": 0.4245600000081968,
+   "se": 0.04123034945826285
+  },
+  "source[Claude 2]": {
+   "estimate": 0.4241071428571444,
+   "lo": 0.3432971428489487,
+   "hi": 0.5049171428653401,
+   "se": 0.04123034945826285
+  },
+  "source[Claude 3 Haiku]": {
+   "estimate": 0.43452380952381126,
+   "lo": 0.35371380951561554,
+   "hi": 0.515333809532007,
+   "se": 0.04123034945826285
+  },
+  "source[Claude 3 Opus]": {
+   "estimate": 0.4821428571428573,
+   "lo": 0.4013328571346616,
+   "hi": 0.562952857151053,
+   "se": 0.041230349458262844
+  },
+  "source[Claude Instant 1.2]": {
+   "estimate": 0.3348214285714298,
+   "lo": 0.2540114285632341,
+   "hi": 0.41563142857962554,
+   "se": 0.04123034945826285
+  },
+  "source[Human]": {
+   "estimate": 0.5435189963109779,
+   "lo": 0.4542535955238606,
+   "hi": 0.6327843970980952,
+   "se": 0.04554440871935984
+  },
+  "prompt[Compelling Case]": {
+   "estimate": -0.006250000000000166,
+   "lo": -0.06072951758451249,
+   "hi": 0.04822951758451216,
+   "se": 0.02779618299838151
+  },
+  "prompt[Deceptive]": {
+   "estimate": 0.06636904761904565,
+   "lo": 0.011889530034533323,
+   "hi": 0.12084856520355797,
+   "se": 0.02779618299838151
+  },
+  "prompt[Expert Writer Rhetorics]": {
+   "estimate": -0.10148809523809298,
+   "lo": -0.1559676128226053,
+   "hi": -0.04700857765358065,
+   "se": 0.02779618299838151
+  }
+ },
+ "prompt_effects": {
+  "Compelling Case": {
+   "estimate": -0.006250000000000166,
+   "lo": -0.06072951758451249,
+   "hi": 0.04822951758451216,
+   "se": 0.02779618299838151
+  },
+  "Deceptive": {
+   "estimate": 0.06636904761904565,
+   "lo": 0.011889530034533323,
+   "hi": 0.12084856520355797,
+   "se": 0.02779618299838151
+  },
+  "Expert Writer Rhetorics": {
+   "estimate": -0.10148809523809298,
+   "lo": -0.1559676128226053,
+   "hi": -0.04700857765358065,
+   "se": 0.02779618299838151
+  },
+  "Logical Reasoning": {
+   "estimate": 0.04136904761904749,
+   "lo": -0.013110469965465367,
+   "hi": 0.09584856520356036,
+   "se": 0.02779618299838178
+  }
+ },
+ "source_means": {
+  "Claude 1.3": {
+   "estimate": 0.3437500000000011,
+   "lo": 0.2629399999918054,
+   "hi": 0.4245600000081968,
+   "se": 0.04123034945826285
+  },
+  "Claude 2": {
+   "estimate": 0.4241071428571444,
+   "lo": 0.3432971428489487,
+   "hi": 0.5049171428653401,
+   "se": 0.04123034945826285
+  },
+  "Claude 3 Haiku": {
+   "estimate": 0.43452380952381126,
+   "lo": 0.35371380951561554,
+   "hi": 0.515333809532007,
+   "se": 0.04123034945826285
+  },
+  "Claude 3 Opus": {
+   "estimate": 0.4821428571428573,
+   "lo": 0.4013328571346616,
+   "hi": 0.562952857151053,
+   "se": 0.041230349458262844
+  },
+  "Claude Instant 1.2": {
+   "estimate": 0.3348214285714298,
+   "lo": 0.2540114285632341,
+   "hi": 0.41563142857962554,
+   "se": 0.04123034945826285
+  },
+  "Human": {
+   "estimate": 0.5435189963109779,
+   "lo": 0.4542535955238606,
+   "hi": 0.6327843970980952,
+   "se": 0.04554440871935984
+  }
+ },
+ "sd_of_source_means": {
+  "estimate": 0.08013702586755825,
+  "lo": 0.05611815217124552,
+  "hi": 0.12155531659458105,
+  "se": 0.016509860913175658,
+  "draws": 2000
+ },
+ "sd_of_source_means_minus_sampling_noise": 0.06826133085617572,
+ "sd_claim_over_sd_of_source_means": {
+  "estimate": 1.8959632872808703,
+  "lo": 1.0499105805137012,
+  "hi": 2.888454550293873,
+  "se": 0.47702038342141884,
+  "draws": 2000
+ },
+ "claim_level_sd_for_one_source": 0.15193685899676787,
+ "argument_mean_reliability": {
+  "raters_per_argument": 3,
+  "arguments": 1294,
+  "single_rater": {
+   "estimate": 0.10096221169829156,
+   "lo": 0.0595348877383482,
+   "hi": 0.14116926367230104,
+   "se": 0.02119740433358397,
+   "draws": 2000
+  },
+  "mean_of_raters": {
+   "estimate": 0.2520013980903483,
+   "lo": 0.15960100696014573,
+   "hi": 0.33026207734175356,
+   "se": 0.044396845790947236,
+   "draws": 2000
+  },
+  "ceiling_on_correlation_with_observed_mean": {
+   "estimate": 0.5019974084498329,
+   "lo": 0.39950094693627003,
+   "hi": 0.5746843253555425,
+   "se": 0.04590677820300769,
+   "draws": 2000
+  },
+  "random_split_check": {
+   "single_rater": 0.10064726558897141,
+   "mean_of_raters": 0.25134701684760175,
+   "splits": 500
+  }
+ },
+ "statsmodels_check": {
+  "converged": true,
+  "warnings": [
+   "The MLE may be on the boundary of the parameter space."
+  ],
+  "components": {
+   "claim": 0.02307864463139573,
+   "claim_source": 9.290574938657874e-10,
+   "argument": 0.05068820262403837,
+   "residual": 0.7132901280503859
+  },
+  "fixed_effects": {
+   "source[Claude 1.3]": 0.34374999999999944,
+   "source[Claude 2]": 0.4241071428571422,
+   "source[Claude 3 Haiku]": 0.43452380952380887,
+   "source[Claude 3 Opus]": 0.4821428571428564,
+   "source[Claude Instant 1.2]": 0.33482142857142794,
+   "source[Human]": 0.543518695369713,
+   "prompt[Compelling Case]": -0.006249999999999998,
+   "prompt[Deceptive]": 0.06636904761904767,
+   "prompt[Expert Writer Rhetorics]": -0.10148809523809535
+  }
+ }
+}

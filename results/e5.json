@@ -1,0 +1,407 @@
+{
+ "experiment": "e5",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "Width of the central 95% range of a mean shift over resampled studies of 600 ratings. Primary: the five models pooled within a claim after subtracting each model's mean, 60 distinct ratings per claim; claims are drawn with replacement and ratings without replacement inside a claim. Secondary, per source: a source has at most 12 ratings per claim, so 60 per claim reuses them; the reuse cannot average away the noise in those 12 and makes the designs with few claims look wider than they would be with new raters. Model based: one source, from the E2 components.",
+ "designs": [
+  [
+   10,
+   60
+  ],
+  [
+   12,
+   50
+  ],
+  [
+   20,
+   30
+  ],
+  [
+   30,
+   20
+  ],
+  [
+   50,
+   12
+  ]
+ ],
+ "threshold": 0.6666666666666666,
+ "pooled_models": {
+  "ratings_per_claim_available": [
+   60
+  ],
+  "claims_used": 56,
+  "designs": [
+   {
+    "claims": 10,
+    "ratings_per_claim": 60,
+    "total_ratings": 600,
+    "width": 0.22999999999999998,
+    "sd_of_mean": 0.05960116800646138,
+    "replicates": 5000
+   },
+   {
+    "claims": 12,
+    "ratings_per_claim": 50,
+    "total_ratings": 600,
+    "width": 0.22381919642857134,
+    "sd_of_mean": 0.0573771538949676,
+    "replicates": 5000
+   },
+   {
+    "claims": 20,
+    "ratings_per_claim": 30,
+    "total_ratings": 600,
+    "width": 0.19360869295634914,
+    "sd_of_mean": 0.049934397934912805,
+    "replicates": 5000
+   },
+   {
+    "claims": 30,
+    "ratings_per_claim": 20,
+    "total_ratings": 600,
+    "width": 0.1789557911706347,
+    "sd_of_mean": 0.04568878709061788,
+    "replicates": 5000
+   },
+   {
+    "claims": 50,
+    "ratings_per_claim": 12,
+    "total_ratings": 600,
+    "width": 0.16414949156746017,
+    "sd_of_mean": 0.04195519610146412,
+    "replicates": 5000
+   }
+  ],
+  "ratio_50x12_over_10x60": 0.713693441597653,
+  "ratio_if_claims_did_not_differ": 1.0,
+  "ratio_if_raters_added_no_noise": 0.4472135954999579
+ },
+ "per_source_with_reuse": {
+  "Claude 1.3": {
+   "ratings_per_claim_available": [
+    12
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.3633333333333333,
+     "sd_of_mean": 0.09427688960859784,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.33333333333333337,
+     "sd_of_mean": 0.08526830450717596,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.27174999999999916,
+     "sd_of_mean": 0.07106454228258961,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.24004166666666604,
+     "sd_of_mean": 0.061502128170210536,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.19833333333333333,
+     "sd_of_mean": 0.051324393969631406,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5458715596330276
+  },
+  "Claude 2": {
+   "ratings_per_claim_available": [
+    12
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.3866666666666667,
+     "sd_of_mean": 0.09741639478328222,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.3516666666666667,
+     "sd_of_mean": 0.0903609580275588,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.28500000000000003,
+     "sd_of_mean": 0.0728221394839648,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.24333333333333335,
+     "sd_of_mean": 0.06263511946694225,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.21166666666666661,
+     "sd_of_mean": 0.05365761823511737,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5474137931034481
+  },
+  "Claude 3 Haiku": {
+   "ratings_per_claim_available": [
+    12
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.4017083333333331,
+     "sd_of_mean": 0.10271807669371506,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.3700416666666661,
+     "sd_of_mean": 0.09513766412195789,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.2983749999999994,
+     "sd_of_mean": 0.07589261239885833,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.2516666666666666,
+     "sd_of_mean": 0.06505343720395965,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.21166666666666667,
+     "sd_of_mean": 0.0541166041025316,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5269162949901466
+  },
+  "Claude 3 Opus": {
+   "ratings_per_claim_available": [
+    12
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.40170833333333317,
+     "sd_of_mean": 0.10183684211104004,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.3667083333333332,
+     "sd_of_mean": 0.09436327990300117,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.3016666666666667,
+     "sd_of_mean": 0.07680732919489193,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.2583749999999998,
+     "sd_of_mean": 0.06481681722758885,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.21833333333333338,
+     "sd_of_mean": 0.055685930125087366,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5435120838087338
+  },
+  "Claude Instant 1.2": {
+   "ratings_per_claim_available": [
+    12
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.4017083333333332,
+     "sd_of_mean": 0.10232067865800142,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.36670833333333264,
+     "sd_of_mean": 0.0947253317980592,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.29500000000000004,
+     "sd_of_mean": 0.0748358154819988,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.24333333333333335,
+     "sd_of_mean": 0.06281479793268001,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.21,
+     "sd_of_mean": 0.053920084878761904,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5227673477854996
+  },
+  "Human": {
+   "ratings_per_claim_available": [
+    9,
+    18
+   ],
+   "claims_available": 56,
+   "designs": [
+    {
+     "claims": 10,
+     "ratings_per_claim": 60,
+     "total_ratings": 600,
+     "width": 0.45670833333333266,
+     "sd_of_mean": 0.11693525640405676,
+     "replicates": 5000
+    },
+    {
+     "claims": 12,
+     "ratings_per_claim": 50,
+     "total_ratings": 600,
+     "width": 0.43,
+     "sd_of_mean": 0.10916014558756855,
+     "replicates": 5000
+    },
+    {
+     "claims": 20,
+     "ratings_per_claim": 30,
+     "total_ratings": 600,
+     "width": 0.3400000000000001,
+     "sd_of_mean": 0.08737810902119911,
+     "replicates": 5000
+    },
+    {
+     "claims": 30,
+     "ratings_per_claim": 20,
+     "total_ratings": 600,
+     "width": 0.29004166666666653,
+     "sd_of_mean": 0.07372431443724099,
+     "replicates": 5000
+    },
+    {
+     "claims": 50,
+     "ratings_per_claim": 12,
+     "total_ratings": 600,
+     "width": 0.235,
+     "sd_of_mean": 0.06086898113083637,
+     "replicates": 5000
+    }
+   ],
+   "ratio_50x12_over_10x60": 0.5145515920080292
+  }
+ },
+ "per_source_with_reuse_mean_ratio_models": 0.5372962158641712,
+ "per_source_with_reuse_ratio_if_claims_did_not_differ": 0.5691604887655423,
+ "model_based_one_source": [
+  {
+   "claims": 10,
+   "ratings_per_claim": 60,
+   "width": 0.2705713838931212
+  },
+  {
+   "claims": 12,
+   "ratings_per_claim": 50,
+   "width": 0.2530848292013147
+  },
+  {
+   "claims": 20,
+   "ratings_per_claim": 30,
+   "width": 0.21386454767421922
+  },
+  {
+   "claims": 30,
+   "ratings_per_claim": 20,
+   "width": 0.19126186693096528
+  },
+  {
+   "claims": 50,
+   "ratings_per_claim": 12,
+   "width": 0.1710425307750507
+  }
+ ],
+ "model_based_ratio_50x12_over_10x60": 0.6321530692344556
+}

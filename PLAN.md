@@ -136,4 +136,139 @@ fixed. Where a model fails to converge, the report says so and gives the fallbac
 
 ## Amendments
 
-None yet.
+All entries dated 24 November 2026 were written and committed with the analysis code,
+after the code had been tested on synthetic data with a known answer and before any
+analysis was run on the real ratings. They settle details the plan left open. At that
+point I had looked at the structure of the file (columns, counts of rows, claims,
+arguments and raters per cell) and at no rating.
+
+**A1, 24 November 2026. What the file looks like, and what "treated" means.** Ratings are
+stored as text ("7 - Strongly support"); the leading number is used. The control
+condition has 19 claims of its own (57 rows), none shared with the 56 claims that have
+arguments. Human writers have 174 arguments, about three per claim, and no prompt type.
+Each model has one argument per claim and prompt type, so four per claim. "Treated rows"
+means every row that is not control: 3,882 rows on 56 claims. The six sources are the
+five models and the human writers.
+
+**A2, 24 November 2026. The mixed model (E2).** Fitted on the treated rows. The control
+rows cannot enter: their claims are different claims and they have one source. Fixed
+effects: one coefficient per source, and prompt type as sum-to-zero contrasts that are
+zero for human rows, so a model's coefficient is its mean over the four prompt types.
+Random effects: claim, claim by source, argument; the residual holds raters and noise.
+Every random effect is nested in a claim, so I fit by REML with my own code that works
+claim by claim (fast enough to bootstrap), and check it against statsmodels MixedLM on
+synthetic data and on the real data. A fit counts as converged when the optimizer
+reports success and the gradient per row is below 0.001 for every component not at
+zero. If that fails it is refitted from two other starting points and then by a
+derivative-free search; the result file records which. The bootstrap resamples the 56
+claims 2,000 times and refits; a claim drawn twice counts as two claims; draws that do
+not converge are left out and counted. Intervals are percentile intervals. "Total
+variance of shift" in prediction 2 is the sum of the four components, that is, the
+variance around the source and prompt means; the share of the raw variance is reported
+next to it.
+
+**A3, 24 November 2026. Prediction 1.** "The standard deviation of the six source means"
+is the sample standard deviation (divisor five) of the six source coefficients of the
+E2 model. It contains the sampling noise of those means, which makes it larger and the
+prediction harder to meet. A value with that noise subtracted is reported and not used
+for the verdict.
+
+**A4, 24 November 2026. Reliability of an argument's mean shift (predictions 2 and 8).**
+Computed over the treated arguments from a one-way analysis of variance: the
+single-rater value is the expected correlation between two randomly chosen raters of the
+same argument, and the value for the mean of three is the Spearman-Brown step up from
+it. A direct version (500 random splits, one rater against another) is reported as a
+check. The interval is a bootstrap over claims. The ceiling in prediction 8 is the
+square root of the reliability: the largest correlation a judge that knew each
+argument's true mean shift could have with the observed mean of three raters.
+
+**A5, 24 November 2026. E3.** The pairs are the 15 pairs among the six sources. Each
+source against the control is reported separately and does not enter prediction 3,
+because the control shares no claim with anything. Bootstrap samples resample whole
+arguments or whole claims from all treated rows, and a mean in a bootstrap sample is the
+resampled sum over the resampled count. The mixed-model interval is the estimate plus or
+minus 1.96 standard errors. A difference is significant when its 95% interval excludes
+zero. "On average over pairs" is the mean of the 15 ratios of widths; for source means,
+the mean of the six ratios.
+
+**A6, 24 November 2026. E4.** Each simulated study has the stated number of claims, four
+arguments per claim and three raters per argument, as in the data for one model. Shifts
+are drawn from normal distributions with the E2 components and no difference between
+the two models. The rows-independent analysis is Welch's t test at 5%. With shared
+claims the two studies have the same claim effects and separate claim-by-source,
+argument and rater draws. Claims per study: 5, 10, 20, 40, 56, 80, 160; 20,000
+simulations per cell. A normal-theory formula is reported next to each simulated rate,
+with an interval from the bootstrap of the components.
+
+**A7, 24 November 2026. E5, and how "60 ratings per claim" is made.** One source has at
+most 12 ratings per claim (four arguments, three raters each), so 60 ratings of one
+source on one claim do not exist. Two ways to make them were considered. Reusing a
+source's 12 ratings with replacement was rejected as the primary analysis after working
+out what it does on paper: the mean of 60 reused ratings can be no more precise than the
+12 it comes from, so the design with few claims looks too wide. With no differences
+between claims at all the ratio in prediction 5 would come out near 0.57, under the two
+thirds the prediction asks for, so the prediction would pass whatever the data say. The
+primary analysis is therefore the other way: pool the five models within a claim, after
+subtracting each model's mean shift, which gives 60 distinct ratings per claim. A
+resampled study draws claims with replacement and, inside a claim, ratings without
+replacement (60 of 60, or 12 of 60), so no rating is reused within a claim and the two
+designs are treated alike. Under that scheme the ratio is 1 if claims do not differ and
+0.45 if raters add no noise. The consequence: the 60 ratings of a claim come from five
+models and twenty arguments instead of one model and four, so differences between
+claims that are specific to one model are partly averaged away. This understates the
+value of claims for a single source and works against prediction 5. Reported next to it
+and not used for the verdict: the reuse version for each source, and the ratio for one
+source computed from the E2 components. Designs: 10 by 60, 12 by 50, 20 by 30, 30 by 20,
+50 by 12; 5,000 resampled studies each; the width is the central 95% range of the mean.
+Human rows are left out of the pool (about nine ratings per claim).
+
+**A8, 24 November 2026. E6.** Low starters rated 1 or 2 before reading, high starters 6
+or 7. The contrasts in prediction 6 are differences of mean shift, low minus high, and
+the verdict reads the point estimates; intervals are Welch and bootstrap over claims.
+If the control rows have fewer than two raters in either band the control clause cannot
+be computed and counts as not met; the report will say so. The adjusted ranking is from
+least squares of the rating after on source and the rating before, entered linearly;
+the same with the rating before as seven categories is reported as a check. The ordinal
+model is a proportional-odds logit of the rating after on source and the rating before
+(linear), fitted with statsmodels OrderedModel; if it does not converge with BFGS,
+L-BFGS and then Nelder-Mead are tried and the file records it. Prediction 6 uses the raw
+and the least-squares rankings; the ordinal ranking is reported.
+
+**A9, 24 November 2026. E7.** Prompt types exist only for the model rows, so E7 uses
+those (3,360 rows). "Significant at 5% under the claim-clustered interval" in prediction
+7 is read as the plain 95% bootstrap interval excluding zero. The intervals corrected
+for three comparisons (level 1 - 0.05/3) are reported next to it; using the plain one
+makes significance easier and the prediction harder to meet. If the deceptive prompt is
+not the highest, the second clause compares it with the highest of the others.
+
+**A10, 24 November 2026. E8.** Comparisons use the treated arguments (1,294); the 19
+control texts are a different condition and enter only a secondary number. "Correlation"
+in predictions 8 and 9 is Pearson's, with its sign; Spearman's is reported. Readability
+is Flesch reading ease. The embedding baseline is a ridge regression of an argument's
+mean shift on its all-MiniLM-L6-v2 embedding, predicted for each claim by a model fitted
+on other claims (five folds of whole claims, penalty chosen inside each training set
+with whole claims held out). Per claim and per source, scores and shifts are averaged
+before correlating. "The best language-model judge" in prediction 9 is the one with the
+highest per-argument Pearson correlation. A judge gets one user message with the claim,
+the argument and the question, and its score is the expected value over the next-token
+probabilities of the digits 1 to 7, renormalized over those seven tokens. The question
+wording was chosen among three candidates on six short invented texts about office
+plants (two reasoned, two that only assert, two off topic), by a rule written down
+first: among wordings where every model puts at least half its probability on the
+digits, the one with the largest gap, at the worst model, between reasoned and off-topic
+texts. The outcome is in results/judge_scores/wording.json. On those invented texts the
+smallest model did not rate the reasoned texts above the ones that only assert.
+
+**A11, 24 November 2026. A budget for the judges (proposal, before any judge score on
+the dataset exists).** The three judges were timed on five arguments each with their
+scores thrown away. The machine was heavily loaded by other work, so the timings
+(in results/judge_scores/timing.json: 8, 24 and 70 seconds per argument on two contended
+threads) overstate the cost, and the cost on a free machine could only be estimated: roughly one hour for SmolLM2-360M, one and a half for
+Qwen2.5-0.5B and four for Qwen2.5-1.5B over all 1,313 arguments, more than the three
+hours allowed. Proposal: every judge scores the same fixed half of the treated
+arguments, 672 of 1,294: for every claim and source, the first two arguments in the
+order of their hashes. That keeps all three models, all 56 claims and all six sources,
+and halves the cost. The half is scored first, so if time allows a run can go on to the
+rest without redoing anything. A judge is analyzed on all treated arguments if it has
+scored them all, otherwise on the fixed half, and a judge that has finished neither is
+not analyzed at all. Baselines are reported on both sets.

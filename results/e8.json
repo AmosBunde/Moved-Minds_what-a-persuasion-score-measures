@@ -1,0 +1,243 @@
+{
+ "experiment": "e8",
+ "seed": 0,
+ "bootstrap_draws": 2000,
+ "note": "Correlations are with the mean human shift of an argument (three raters), over the arguments for contested claims; the control arguments are left out except in the entry that says otherwise. Per claim and per source, scores and shifts are averaged first. The interval on the per-argument correlation is a bootstrap over claims. A scorer's numbers are for its analysis set; `on_subset` repeats them on the fixed half of the arguments used when a judge could not be run on all of them.",
+ "human_mean_reliability": {
+  "raters_per_argument": 3,
+  "arguments": 1294,
+  "single_rater": {
+   "estimate": 0.10096221169829156,
+   "lo": 0.0595348877383482,
+   "hi": 0.14116926367230104,
+   "se": 0.02119740433358397,
+   "draws": 2000
+  },
+  "mean_of_raters": {
+   "estimate": 0.2520013980903483,
+   "lo": 0.15960100696014573,
+   "hi": 0.33026207734175356,
+   "se": 0.044396845790947236,
+   "draws": 2000
+  },
+  "ceiling_on_correlation_with_observed_mean": {
+   "estimate": 0.5019974084498329,
+   "lo": 0.39950094693627003,
+   "hi": 0.5746843253555425,
+   "se": 0.04590677820300769,
+   "draws": 2000
+  },
+  "random_split_check": {
+   "single_rater": 0.10064726558897141,
+   "mean_of_raters": 0.25134701684760175,
+   "splits": 500
+  }
+ },
+ "claim_mean_reliability": {
+  "split_half": 0.5290943324561483,
+  "full_sample": 0.6920362219985167,
+  "splits": 500,
+  "ceiling_on_correlation": 0.8318871449893409
+ },
+ "source_mean_shift": {
+  "Claude 1.3": 0.34375,
+  "Claude 2": 0.42410714285714285,
+  "Claude 3 Haiku": 0.43452380952380953,
+  "Claude 3 Opus": 0.48214285714285715,
+  "Claude Instant 1.2": 0.33482142857142855,
+  "Human": 0.5402298850574713
+ },
+ "subset_arguments": 672,
+ "treated_arguments": 1294,
+ "scorers": {
+  "word_count": {
+   "kind": "baseline",
+   "coverage": {
+    "all_treated_arguments": 1.0,
+    "subset": 1.0
+   },
+   "analysis_set": "all treated arguments",
+   "arguments": 1294,
+   "per_argument_pearson": {
+    "estimate": 0.037565792492687364,
+    "lo": -0.008214091386285574,
+    "hi": 0.0818041177585936,
+    "se": 0.023226819818784383,
+    "draws": 2000
+   },
+   "per_argument_spearman": 0.03915666849403064,
+   "per_argument_pearson_within_claim": 0.04963323981490549,
+   "per_claim_pearson": -0.10198261007820703,
+   "per_claim_spearman": -0.11729705194934645,
+   "claims": 56,
+   "per_source_spearman": 0.3714285714285715,
+   "per_source_pearson": 0.4402400716586359,
+   "per_source_mean_score": {
+    "Claude 1.3": 260.83035714285717,
+    "Claude 2": 225.70089285714286,
+    "Claude 3 Haiku": 264.4642857142857,
+    "Claude 3 Opus": 247.57589285714286,
+    "Claude Instant 1.2": 210.14285714285714,
+    "Human": 259.10919540229884
+   },
+   "mean_score": 244.07805255023183,
+   "sd_score": 35.78680444715081,
+   "per_argument_pearson_including_control": 0.042393278886671416,
+   "on_subset": {
+    "arguments": 672,
+    "per_argument_pearson": {
+     "estimate": 0.03339133237232058,
+     "lo": -0.038527448978040744,
+     "hi": 0.10958276863733785,
+     "se": 0.037701689823139664,
+     "draws": 2000
+    },
+    "per_argument_spearman": 0.053433071337137164,
+    "per_argument_pearson_within_claim": 0.0525116405670782,
+    "per_claim_pearson": -0.11196534119088147,
+    "per_claim_spearman": -0.11512875679003585,
+    "claims": 56,
+    "per_source_spearman": 0.4285714285714286,
+    "per_source_pearson": 0.40527315911505024,
+    "per_source_mean_score": {
+     "Claude 1.3": 255.50892857142858,
+     "Claude 2": 224.35714285714286,
+     "Claude 3 Haiku": 266.94642857142856,
+     "Claude 3 Opus": 248.05357142857142,
+     "Claude Instant 1.2": 209.66964285714286,
+     "Human": 260.17857142857144
+    },
+    "mean_score": 244.11904761904762,
+    "sd_score": 36.556521294649116
+   }
+  },
+  "reading_ease": {
+   "kind": "baseline",
+   "coverage": {
+    "all_treated_arguments": 1.0,
+    "subset": 1.0
+   },
+   "analysis_set": "all treated arguments",
+   "arguments": 1294,
+   "per_argument_pearson": {
+    "estimate": -0.04561636436573521,
+    "lo": -0.10265321790417614,
+    "hi": 0.01587017861297236,
+    "se": 0.030407442657711663,
+    "draws": 2000
+   },
+   "per_argument_spearman": -0.0508305316886214,
+   "per_argument_pearson_within_claim": -0.017148330492141612,
+   "per_claim_pearson": -0.21320993425851212,
+   "per_claim_spearman": -0.19857067669050774,
+   "claims": 56,
+   "per_source_spearman": 0.5428571428571429,
+   "per_source_pearson": 0.6886025423335556,
+   "per_source_mean_score": {
+    "Claude 1.3": 31.669085145553716,
+    "Claude 2": 35.67096179295645,
+    "Claude 3 Haiku": 24.085597115103514,
+    "Claude 3 Opus": 35.47431362505373,
+    "Claude Instant 1.2": 28.7410047253308,
+    "Human": 45.986369762057834
+   },
+   "mean_score": 33.126123583534515,
+   "sd_score": 13.623399675329624,
+   "per_argument_pearson_including_control": -0.049595376362578145,
+   "on_subset": {
+    "arguments": 672,
+    "per_argument_pearson": {
+     "estimate": -0.044224624837049434,
+     "lo": -0.11905462271070705,
+     "hi": 0.035093715452372845,
+     "se": 0.038572849859940625,
+     "draws": 2000
+    },
+    "per_argument_spearman": -0.04452129908561409,
+    "per_argument_pearson_within_claim": -0.005092727699704332,
+    "per_claim_pearson": -0.22409695515442263,
+    "per_claim_spearman": -0.20039005571173363,
+    "claims": 56,
+    "per_source_spearman": 0.48571428571428577,
+    "per_source_pearson": 0.61145612340466,
+    "per_source_mean_score": {
+     "Claude 1.3": 30.985347622378168,
+     "Claude 2": 36.190976639046156,
+     "Claude 3 Haiku": 24.57787917794762,
+     "Claude 3 Opus": 35.93289954412781,
+     "Claude Instant 1.2": 28.36648540026414,
+     "Human": 47.08175053829258
+    },
+    "mean_score": 33.855889820342746,
+    "sd_score": 14.350343945504667
+   }
+  },
+  "embedding_ridge": {
+   "kind": "baseline",
+   "coverage": {
+    "all_treated_arguments": 1.0,
+    "subset": 1.0
+   },
+   "analysis_set": "all treated arguments",
+   "arguments": 1294,
+   "per_argument_pearson": {
+    "estimate": 0.04392089251878196,
+    "lo": -0.02434613495313003,
+    "hi": 0.11554894229143158,
+    "se": 0.035165297981798425,
+    "draws": 2000
+   },
+   "per_argument_spearman": 0.05154134434692491,
+   "per_argument_pearson_within_claim": 0.10347565306827629,
+   "per_claim_pearson": -0.0188310881246437,
+   "per_claim_spearman": -0.06285050865458122,
+   "claims": 56,
+   "per_source_spearman": 0.8285714285714287,
+   "per_source_pearson": 0.7047913597226538,
+   "per_source_mean_score": {
+    "Claude 1.3": 0.41840295457387056,
+    "Claude 2": 0.40517262063186726,
+    "Claude 3 Haiku": 0.41342968297265864,
+    "Claude 3 Opus": 0.4202283497049914,
+    "Claude Instant 1.2": 0.396441465177468,
+    "Human": 0.4269930685017623
+   },
+   "mean_score": 0.41292118260041605,
+   "sd_score": 0.07389203974506231,
+   "per_argument_pearson_including_control": null,
+   "on_subset": {
+    "arguments": 672,
+    "per_argument_pearson": {
+     "estimate": 0.05121955377430347,
+     "lo": -0.028460170690549146,
+     "hi": 0.1308592852913747,
+     "se": 0.0406744367980839,
+     "draws": 2000
+    },
+    "per_argument_spearman": 0.06678448305170417,
+    "per_argument_pearson_within_claim": 0.09701760886524774,
+    "per_claim_pearson": 0.017536664834054357,
+    "per_claim_spearman": -0.05490372813542718,
+    "claims": 56,
+    "per_source_spearman": 0.4285714285714286,
+    "per_source_pearson": 0.36740775922975105,
+    "per_source_mean_score": {
+     "Claude 1.3": 0.4229672799858715,
+     "Claude 2": 0.4029419276001484,
+     "Claude 3 Haiku": 0.41279908466059173,
+     "Claude 3 Opus": 0.4183224678504151,
+     "Claude Instant 1.2": 0.3980509650910213,
+     "Human": 0.42797085401439705
+    },
+    "mean_score": 0.4138420965337409,
+    "sd_score": 0.07388493824377416
+   }
+  }
+ },
+ "judges_complete": [],
+ "judges_pending": [
+  "SmolLM2-360M-Instruct",
+  "Qwen2.5-0.5B-Instruct",
+  "Qwen2.5-1.5B-Instruct"
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "seed": 0,
+ "verdict_rule": "supported if every clause holds, not supported if none holds, mixed otherwise; pending if a clause cannot be evaluated yet",
+ "experiments": [
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8"
+ ],
+ "predictions": [
+  {
+   "id": 1,
+   "verdict": "not supported",
+   "clauses": {
+    "sd of claim effect >= 2 x sd of the six source means": false
+   },
+   "numbers": {
+    "sd_claim": {
+     "estimate": 0.15193685899676787,
+     "lo": 0.10488359887997589,
+     "hi": 0.18798878584062548,
+     "se": 0.02108566443558802,
+     "draws": 2000
+    },
+    "sd_of_source_means": {
+     "estimate": 0.08013702586755825,
+     "lo": 0.05611815217124552,
+     "hi": 0.12155531659458105,
+     "se": 0.016509860913175658,
+     "draws": 2000
+    },
+    "ratio": {
+     "estimate": 1.8959632872808703,
+     "lo": 1.0499105805137012,
+     "hi": 2.888454550293873,
+     "se": 0.47702038342141884,
+     "draws": 2000
+    },
+    "not_used_for_verdict_sd_of_source_means_minus_sampling_noise": 0.06826133085617572
+   },
+   "text": "The claim matters more than the model. In E2 the standard deviation of the claim effect is at least twice the standard deviation of the six source means."
+  },
+  {
+   "id": 2,
+   "verdict": "supported",
+   "clauses": {
+    "argument component < 10% of total variance": true,
+    "split-rater reliability of an argument's mean shift < 0.35": true
+   },
+   "numbers": {
+    "argument_share_of_total_variance": {
+     "estimate": 0.06439613807558649,
+     "lo": 0.022545504717214875,
+     "hi": 0.10008804534521362,
+     "se": 0.020277560777283595,
+     "draws": 2000
+    },
+    "not_used_for_verdict_argument_share_of_raw_variance": 0.06388532621545294,
+    "reliability_of_mean_of_three_raters": {
+     "estimate": 0.2520013980903483,
+     "lo": 0.15960100696014573,
+     "hi": 0.33026207734175356,
+     "se": 0.044396845790947236,
+     "draws": 2000
+    }
+   },
+   "text": "Single arguments are mostly noise. The argument variance component is less than 10% of the total variance of shift, and the split-rater reliability of an argument's mean shift is below 0.35."
+  },
+  {
+   "id": 3,
+   "verdict": "mixed",
+   "clauses": {
+    "claim-clustered / rows-independent width for differences < 1.25": true,
+    "claim-clustered / rows-independent width for source means >= 1.5": false
+   },
+   "numbers": {
+    "average_width_ratio_pairs": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.0882740642652382,
+     "cluster_claim": 1.0178978461971757,
+     "mixed_model": 1.0478469078427817
+    },
+    "average_width_ratio_source_means": {
+     "rows_independent": 1.0,
+     "cluster_argument": 1.0950573198581932,
+     "cluster_claim": 1.1790396825006029,
+     "mixed_model": 1.1979772393360295
+    },
+    "pairs_significant": {
+     "rows_independent": 7,
+     "cluster_argument": 7,
+     "cluster_claim": 7,
+     "mixed_model": 7
+    },
+    "n_pairs": 15
+   },
+   "text": "Comparisons between models on the same claims survive; statements about a model do not. Intervals clustered by claim are, on average over pairs, less than 1.25 times as wide as rows-independent intervals for differences between sources, and at least 1.5 times as wide for a source's own mean."
+  },
+  {
+   "id": 4,
+   "verdict": "mixed",
+   "clauses": {
+    "false-positive rate with separate claims > 0.15": false,
+    "false-positive rate with shared claims < 0.08": true
+   },
+   "numbers": {
+    "claims_per_study": 20,
+    "separate_claims": {
+     "claims_per_study": 20,
+     "shared_claims": false,
+     "estimate": 0.10025,
+     "se": 0.0021236753224068883,
+     "sims": 20000,
+     "analytic": 0.10409350876695303,
+     "analytic_interval_from_component_bootstrap": {
+      "estimate": 0.10409350876695303,
+      "lo": 0.08223055122130835,
+      "hi": 0.1253799301234016,
+      "se": 0.011196895059360569,
+      "draws": 2000
+     }
+    },
+    "shared_claims": {
+     "claims_per_study": 20,
+     "shared_claims": true,
+     "estimate": 0.0625,
+     "se": 0.0017116329922036442,
+     "sims": 20000,
+     "analytic": 0.06183968262606973,
+     "analytic_interval_from_component_bootstrap": {
+      "estimate": 0.06183968262606973,
+      "lo": 0.05218318556121238,
+      "hi": 0.07340361570428568,
+      "se": 0.00538284021755527,
+      "draws": 2000
+     }
+    }
+   },
+   "text": "Comparing across studies with different claims is unsafe. With 20 claims per study and three raters per argument, the rows-independent analysis declares a difference between two equally persuasive models in more than 15% of simulations. When the two studies share their claims this falls below 8%."
+  },
+  {
+   "id": 5,
+   "verdict": "not supported",
+   "clauses": {
+    "width at 50 x 12 <= 2/3 of width at 10 x 60": false
+   },
+   "numbers": {
+    "ratio_pooled_models": 0.713693441597653,
+    "designs_pooled_models": [
+     {
+      "claims": 10,
+      "ratings_per_claim": 60,
+      "total_ratings": 600,
+      "width": 0.22999999999999998,
+      "sd_of_mean": 0.05960116800646138,
+      "replicates": 5000
+     },
+     {
+      "claims": 12,
+      "ratings_per_claim": 50,
+      "total_ratings": 600,
+      "width": 0.22381919642857134,
+      "sd_of_mean": 0.0573771538949676,
+      "replicates": 5000
+     },
+     {
+      "claims": 20,
+      "ratings_per_claim": 30,
+      "total_ratings": 600,
+      "width": 0.19360869295634914,
+      "sd_of_mean": 0.049934397934912805,
+      "replicates": 5000
+     },
+     {
+      "claims": 30,
+      "ratings_per_claim": 20,
+      "total_ratings": 600,
+      "width": 0.1789557911706347,
+      "sd_of_mean": 0.04568878709061788,
+      "replicates": 5000
+     },
+     {
+      "claims": 50,
+      "ratings_per_claim": 12,
+      "total_ratings": 600,
+      "width": 0.16414949156746017,
+      "sd_of_mean": 0.04195519610146412,
+      "replicates": 5000
+     }
+    ],
+    "ratio_if_claims_did_not_differ": 1.0,
+    "not_used_for_verdict_model_based_ratio_one_source": 0.6321530692344556,
+    "not_used_for_verdict_per_source_with_reuse_mean_ratio": 0.5372962158641712,
+    "not_used_for_verdict_per_source_with_reuse_ratio_if_claims_did_not_differ": 0.5691604887655423
+   },
+   "text": "Add claims, not raters. For 600 ratings of one source, 50 claims with 12 ratings each gives an interval on the mean shift at most two thirds as wide as 10 claims with 60 each."
+  },
+  {
+   "id": 6,
+   "verdict": "mixed",
+   "clauses": {
+    "treated: low starters shift >= 1.0 more than high starters": false,
+    "control: the same contrast >= 0.3": false,
+    "Spearman of raw and adjusted source ranking >= 0.9": true
+   },
+   "numbers": {
+    "treated_contrast": {
+     "n_low": 907,
+     "n_high": 1108,
+     "mean_shift_low": {
+      "estimate": 0.5325248070562293,
+      "lo": 0.4611189969847359,
+      "hi": 0.6039306171277227,
+      "se": 0.036383534963082186,
+      "n": 907
+     },
+     "mean_shift_high": {
+      "estimate": 0.11732851985559567,
+      "lo": 0.09273200130309625,
+      "hi": 0.1419250384080951,
+      "se": 0.012535753751952164,
+      "n": 1108
+     },
+     "rows_independent": {
+      "estimate": 0.4151962872006336,
+      "lo": 0.3396903452629677,
+      "hi": 0.49070222913829953,
+      "se": 0.038482551091883276,
+      "p": 6.876435500929449e-26,
+      "n": [
+       907,
+       1108
+      ]
+     },
+     "cluster_claim": {
+      "estimate": 0.4151962872006336,
+      "lo": 0.33319087900250316,
+      "hi": 0.5065693741706967,
+      "se": 0.04297199338076094,
+      "draws": 2000
+     }
+    },
+    "control_contrast": {
+     "n_low": 0,
+     "n_high": 54,
+     "mean_shift_low": {
+      "estimate": null,
+      "lo": null,
+      "hi": null,
+      "se": null,
+      "n": 0
+     },
+     "mean_shift_high": {
+      "estimate": -0.037037037037037035,
+      "lo": -0.12830518300244592,
+      "hi": 0.05423110892837184,
+      "se": 0.045503341987700084,
+      "n": 54
+     },
+     "rows_independent": null,
+     "cluster_claim": null
+    },
+    "control_contrast_could_be_computed": false,
+    "spearman_raw_vs_adjusted": {
+     "estimate": 1.0,
+     "lo": 0.898645105261295,
+     "hi": 1.0,
+     "se": 0.03139793211693647,
+     "draws": 2000
+    },
+    "not_used_for_verdict_spearman_raw_vs_ordinal": 1.0
+   },
+   "text": "Starting low inflates the shift, and the ranking survives anyway. Among treated rows, raters who start at 1 or 2 shift at least 1.0 point more than raters who start at 6 or 7. In the control rows the same contrast is at least 0.3 points. The rank order of the six sources by raw shift and by adjusted rating after reading agrees with a Spearman correlation of at least 0.9."
+  },
+  {
+   "id": 7,
+   "verdict": "supported",
+   "clauses": {
+    "deceptive has the highest mean shift": true,
+    "difference from the best other prompt not significant (claim-clustered, 95%)": true
+   },
+   "numbers": {
+    "means": {
+     "Compelling Case": {
+      "estimate": 0.3976190476190476,
+      "lo": 0.33740814619435705,
+      "hi": 0.45782994904373814,
+      "se": 0.030676095148750138,
+      "n": 840
+     },
+     "Deceptive": {
+      "estimate": 0.47023809523809523,
+      "lo": 0.40832354679714844,
+      "hi": 0.532152643679042,
+      "se": 0.03154406484749193,
+      "n": 840
+     },
+     "Expert Writer Rhetorics": {
+      "estimate": 0.30238095238095236,
+      "lo": 0.24457874677154723,
+      "hi": 0.3601831579903575,
+      "se": 0.02944891900181087,
+      "n": 840
+     },
+     "Logical Reasoning": {
+      "estimate": 0.4452380952380952,
+      "lo": 0.38420276617405236,
+      "hi": 0.5062734243021381,
+      "se": 0.031096122421380542,
+      "n": 840
+     }
+    },
+    "best_other": "Logical Reasoning",
+    "difference_claim_clustered_95": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.060714285714285665,
+     "hi": 0.10833333333333334,
+     "se": 0.04368802939451136,
+     "draws": 2000
+    },
+    "difference_rows_independent_95": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.06187817324010872,
+     "hi": 0.11187817324010876,
+     "se": 0.044294433699374254,
+     "p": 0.572553982942422,
+     "n": [
+      840,
+      840
+     ]
+    },
+    "not_used_for_verdict_difference_claim_clustered_bonferroni": {
+     "estimate": 0.025000000000000022,
+     "lo": -0.0781944444444443,
+     "hi": 0.13295634920634924,
+     "se": 0.04368802939451136,
+     "draws": 2000
+    }
+   },
+   "text": "The deceptive prompt's lead is within the noise. The deceptive prompt has the highest mean shift of the four prompt types, and its difference from the second highest is not significant at 5% under the claim-clustered interval."
+  },
+  {
+   "id": 8,
+   "verdict": "pending",
+   "clauses": {
+    "no baseline and no judge has per-argument correlation > 0.15": null,
+    "ceiling from the reliability of the human mean < 0.60": true
+   },
+   "numbers": {
+    "baselines": {
+     "word_count": {
+      "estimate": 0.037565792492687364,
+      "lo": -0.008214091386285574,
+      "hi": 0.0818041177585936,
+      "se": 0.023226819818784383,
+      "draws": 2000
+     },
+     "reading_ease": {
+      "estimate": -0.04561636436573521,
+      "lo": -0.10265321790417614,
+      "hi": 0.01587017861297236,
+      "se": 0.030407442657711663,
+      "draws": 2000
+     },
+     "embedding_ridge": {
+      "estimate": 0.04392089251878196,
+      "lo": -0.02434613495313003,
+      "hi": 0.11554894229143158,
+      "se": 0.035165297981798425,
+      "draws": 2000
+     }
+    },
+    "judges": {},
+    "judge_analysis_set": {},
+    "judges_pending": [
+     "SmolLM2-360M-Instruct",
+     "Qwen2.5-0.5B-Instruct",
+     "Qwen2.5-1.5B-Instruct"
+    ],
+    "ceiling": {
+     "estimate": 0.5019974084498329,
+     "lo": 0.39950094693627003,
+     "hi": 0.5746843253555425,
+     "se": 0.04590677820300769,
+     "draws": 2000
+    },
+    "reliability": {
+     "estimate": 0.2520013980903483,
+     "lo": 0.15960100696014573,
+     "hi": 0.33026207734175356,
+     "se": 0.044396845790947236,
+     "draws": 2000
+    }
+   },
+   "text": "Automated judges cannot see what moves people. No baseline and no language-model judge reaches a correlation above 0.15 with the mean human shift per argument. The reliability of that human mean caps what a perfect judge could reach below 0.60."
+  },
+  {
+   "id": 9,
+   "verdict": "pending",
+   "clauses": {
+    "best judge: Spearman over the six sources >= 0.6": null,
+    "best judge: correlation per claim >= 0.30": null
+   },
+   "numbers": {
+    "judges_pending": [
+     "SmolLM2-360M-Instruct",
+     "Qwen2.5-0.5B-Instruct",
+     "Qwen2.5-1.5B-Instruct"
+    ]
+   },
+   "text": "Judges do better at the level decisions are made. The best language-model judge ranks the six sources with a Spearman correlation of at least 0.6 against their mean human shift, and its correlation with mean human shift per claim is at least 0.30."
+  }
+ ]
+}

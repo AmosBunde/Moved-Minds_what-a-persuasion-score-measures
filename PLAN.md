@@ -272,3 +272,14 @@ and halves the cost. The half is scored first, so if time allows a run can go on
 rest without redoing anything. A judge is analyzed on all treated arguments if it has
 scored them all, otherwise on the fixed half, and a judge that has finished neither is
 not analyzed at all. Baselines are reported on both sets.
+
+**A12, 24 November 2026, after the first run on the real ratings. Nothing was changed.**
+E1 to E7 and the baselines of E8 were run once with seed 0 and the code as committed;
+no analysis choice was revisited after seeing a result. Two things the run showed that
+the plan did not expect are recorded here and left as they are. First, the dataset's own
+column `persuasiveness_metric` equals the rating after minus the rating before in 3,935
+rows and has the opposite sign in four rows, all of them control rows and the only
+control rows where the rating changed. This study keeps the plan's definition (after
+minus before), under which the control mean is -0.07; with the dataset's column it
+would be +0.07. Second, no control rater started at 1 or 2 (51 of 57 started at 7), so
+the control clause of prediction 6 could not be computed and, by A8, counts as not met.

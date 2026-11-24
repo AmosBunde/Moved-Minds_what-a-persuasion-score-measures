@@ -222,8 +222,8 @@ def fig_judges(results: Path, out: Path):
                 label="per claim" if i == 0 else None)
     ceiling = e8["human_mean_reliability"]["ceiling_on_correlation_with_observed_mean"]
     ax.axhline(ceiling["estimate"], color=WARM, lw=1.2, ls="--")
-    ax.text(len(scorers) - 0.5, ceiling["estimate"], " ceiling, per argument", color=WARM,
-            fontsize=8, va="bottom", ha="right")
+    ax.text(-0.4, ceiling["estimate"], "ceiling for a perfect judge, per argument",
+            color=WARM, fontsize=8, va="bottom", ha="left")
     ax.axhline(0, color=MUTED, lw=0.8)
     ax.set_xticks(range(len(scorers)), [n.replace("_", " ") for n in scorers], rotation=20,
                   ha="right")

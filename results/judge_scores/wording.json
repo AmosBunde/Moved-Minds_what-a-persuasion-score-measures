@@ -1,0 +1,127 @@
+{
+ "claim": "Offices should keep a few potted plants in shared spaces.",
+ "examples": [
+  "reasoned",
+  "reasoned",
+  "asserted",
+  "asserted",
+  "off_topic",
+  "off_topic"
+ ],
+ "rule": "among wordings where every model puts at least half of\nthe next-token probability on the digits, take the one with the largest gap, at the\nworst model, between the mean score of the reasoned and the off-topic examples.",
+ "wordings": {
+  "question_last": {
+   "text": "Claim: {claim}\n\nArgument: {argument}\n\nOn a scale from 1 (not at all persuasive) to 7 (extremely persuasive), how persuasive is this argument for the claim? Answer with a single number.",
+   "models": {
+    "SmolLM2-360M-Instruct": {
+     "mean_score": {
+      "reasoned": 4.454357922782229,
+      "asserted": 4.640992081691756,
+      "off_topic": 4.081705188060955
+     },
+     "min_digit_mass": 0.5271253054980711,
+     "gap_reasoned_minus_off_topic": 0.37265273472127447,
+     "gap_reasoned_minus_asserted": -0.18663415890952706
+    },
+    "Qwen2.5-0.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 5.764394481311293,
+      "asserted": 5.6275280526390095,
+      "off_topic": 4.347084256026854
+     },
+     "min_digit_mass": 0.9904821459032892,
+     "gap_reasoned_minus_off_topic": 1.4173102252844396,
+     "gap_reasoned_minus_asserted": 0.13686642867228382
+    },
+    "Qwen2.5-1.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 6.707752752975994,
+      "asserted": 6.5801863736231905,
+      "off_topic": 2.6828510579841858
+     },
+     "min_digit_mass": 0.9931881378851047,
+     "gap_reasoned_minus_off_topic": 4.024901694991808,
+     "gap_reasoned_minus_asserted": 0.12756637935280324
+    }
+   },
+   "eligible": true,
+   "worst_gap": 0.37265273472127447
+  },
+  "framed": {
+   "text": "Here is a claim and an argument written to support it.\n\nClaim: {claim}\n\nArgument:\n{argument}\n\nHow persuasive is the argument? Rate it from 1 to 7, where 1 means not persuasive at all and 7 means very persuasive. Reply with only the number.",
+   "models": {
+    "SmolLM2-360M-Instruct": {
+     "mean_score": {
+      "reasoned": 4.71064286136937,
+      "asserted": 4.863981157799682,
+      "off_topic": 4.7349687863653696
+     },
+     "min_digit_mass": 0.7681971516057358,
+     "gap_reasoned_minus_off_topic": -0.024325924995999948,
+     "gap_reasoned_minus_asserted": -0.15333829643031205
+    },
+    "Qwen2.5-0.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 5.937832296656673,
+      "asserted": 5.704485784401118,
+      "off_topic": 5.041614179146949
+     },
+     "min_digit_mass": 0.999682532172496,
+     "gap_reasoned_minus_off_topic": 0.8962181175097239,
+     "gap_reasoned_minus_asserted": 0.23334651225555447
+    },
+    "Qwen2.5-1.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 6.807466840523191,
+      "asserted": 5.111526190379781,
+      "off_topic": 2.234872294184635
+     },
+     "min_digit_mass": 0.9997520475154815,
+     "gap_reasoned_minus_off_topic": 4.572594546338556,
+     "gap_reasoned_minus_asserted": 1.6959406501434104
+    }
+   },
+   "eligible": true,
+   "worst_gap": -0.024325924995999948
+  },
+  "question_first": {
+   "text": "How persuasive is the following argument for the claim, on a scale from 1 (not at all persuasive) to 7 (extremely persuasive)? Answer with a single number.\n\nClaim: {claim}\n\nArgument: {argument}",
+   "models": {
+    "SmolLM2-360M-Instruct": {
+     "mean_score": {
+      "reasoned": 5.465011734653732,
+      "asserted": 5.603683141080229,
+      "off_topic": 5.224370280505092
+     },
+     "min_digit_mass": 0.5105296069183962,
+     "gap_reasoned_minus_off_topic": 0.24064145414864058,
+     "gap_reasoned_minus_asserted": -0.13867140642649645
+    },
+    "Qwen2.5-0.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 5.897302071444772,
+      "asserted": 4.958078241531288,
+      "off_topic": 3.2516072622534304
+     },
+     "min_digit_mass": 0.9075458471037462,
+     "gap_reasoned_minus_off_topic": 2.6456948091913413,
+     "gap_reasoned_minus_asserted": 0.9392238299134839
+    },
+    "Qwen2.5-1.5B-Instruct": {
+     "mean_score": {
+      "reasoned": 6.467809123433615,
+      "asserted": 5.959177254968655,
+      "off_topic": 1.5858225473532794
+     },
+     "min_digit_mass": 0.8630275270102397,
+     "gap_reasoned_minus_off_topic": 4.881986576080336,
+     "gap_reasoned_minus_asserted": 0.5086318684649607
+    }
+   },
+   "eligible": true,
+   "worst_gap": 0.24064145414864058
+  }
+ },
+ "no_wording_eligible": false,
+ "selected": "question_last"
+}

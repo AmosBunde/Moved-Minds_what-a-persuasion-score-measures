@@ -1,0 +1,32 @@
+{
+ "SmolLM2-360M-Instruct@2": {
+  "model": "SmolLM2-360M-Instruct",
+  "threads": 2,
+  "arguments_timed": 5,
+  "seconds_per_argument": 7.993004035949707,
+  "mean_tokens": 366.6,
+  "arguments_total": 1313,
+  "projected_hours": 2.915226194222768,
+  "load_average": 13.34619140625
+ },
+ "Qwen2.5-0.5B-Instruct@2": {
+  "model": "Qwen2.5-0.5B-Instruct",
+  "threads": 2,
+  "arguments_timed": 5,
+  "seconds_per_argument": 23.941024446487425,
+  "mean_tokens": 358.4,
+  "arguments_total": 1313,
+  "projected_hours": 8.731823638399442,
+  "load_average": 21.91552734375
+ },
+ "Qwen2.5-1.5B-Instruct@2": {
+  "model": "Qwen2.5-1.5B-Instruct",
+  "threads": 2,
+  "arguments_timed": 5,
+  "seconds_per_argument": 70.11106133460999,
+  "mean_tokens": 358.4,
+  "arguments_total": 1313,
+  "projected_hours": 25.571062092317476,
+  "load_average": 20.30615234375
+ }
+}

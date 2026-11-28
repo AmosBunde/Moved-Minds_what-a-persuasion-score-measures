@@ -19,24 +19,25 @@ What the study shows:
 
 - **Almost all of the variation is the reader.** In a mixed model of the shift, 91% of
   the variance is residual: which person rated, and noise. The argument accounts for 6%,
-  the claim for 3%, and the interaction of claim and source for nothing measurable.
+  the claim for 3%, and no interaction of claim and source was detected.
 - **The claim matters about twice as much as the source, and no more.** The standard
   deviation of the claim effect is 0.152 points and that of the six source means 0.080,
   a ratio of 1.90 (95% interval 1.05 to 2.89). I predicted at least 2.
 - **Error bars barely change when claims are treated as a sample.** Intervals clustered
   by claim are 1.02 times as wide as intervals that treat every rating as independent
   for a difference between two sources, and 1.18 times as wide for one source's own
-  mean. I predicted at least 1.5 for the second and was wrong. The same seven of fifteen
-  pairs of sources differ under either interval, with one pair swapped.
+  mean. I predicted at least 1.5 for the second and was wrong. Seven of fifteen pairs of
+  sources differ under either interval, six of them the same pairs.
 - **Comparing two studies with the simple analysis is wrong twice as often as it
   claims, and more raters make it worse.** Two equally persuasive models, each with its
   own claims and three raters per argument, are declared different in 10.0% of
-  simulations at a nominal 5%. I predicted more than 15%. The rate does not depend on
-  the number of claims. It rises to 24% with ten raters per argument and 44% with
-  thirty.
-- **Starting low does not inflate the shift much. Starting high prevents it.** Raters
-  who started at 1 or 2 shifted 0.42 points more than raters who started at 6 or 7. I
-  predicted at least 1.0. Raters who started at 7 could not move up and shifted -0.03.
+  simulations at a nominal 5%. I predicted more than 15%. With the ratings per claim
+  held fixed, the rate does not depend on the number of claims. It rises to 24% with
+  ten raters per argument and 45% with thirty.
+- **Starting low does not inflate the shift much. Starting high goes with almost no
+  shift.** Raters who started at 1 or 2 shifted 0.42 points more than raters who
+  started at 6 or 7. I predicted at least 1.0. Raters who started at 7 could not move
+  up and shifted -0.03.
   The ranking of the six sources is the same with or without adjustment for the
   starting rating.
 - **The deceptive prompt's lead is within the noise.** It has the highest mean shift,
@@ -47,7 +48,7 @@ What the study shows:
 - **Three small language models used as judges saw nothing of what moved people.**
   Their correlations with the human shift per argument were -0.10, -0.10 and -0.05,
   against a ceiling of 0.50. They did no better per claim (-0.15, -0.27, -0.10, with a
-  ceiling of 0.83) or at ranking the six sources (-0.26, -0.09, -0.54). I predicted the
+  ceiling of about 0.73) or at ranking the six sources (-0.26, -0.09, -0.54). I predicted the
   best of them would rank the sources at 0.6 or better and was wrong.
 
 The premise I started from was that the choice of claims would dominate a persuasion
@@ -117,8 +118,9 @@ cannot serve as a baseline for how ratings drift without an argument.
   next-token probabilities of the digits 1 to 7.
 
 Details of each choice, fixed before the first run on the real ratings, are in
-Amendments A1 to A11 of the plan. Seed 0 throughout. Nothing was rerun or changed after
-a result was seen (A12).
+Amendments A1 to A11 of the plan. Seed 0 throughout. E1 to E7 and the baselines were
+run once and nothing was changed after their results were seen (A12). The judges were
+run afterwards with the same code; the largest judge's run was interrupted and resumed.
 
 ## Results
 
@@ -135,7 +137,7 @@ Mean shift with intervals that treat rows as independent:
 | Claude 3 Haiku | 0.435 | 0.369 to 0.500 | 672 |
 | Claude 2 | 0.424 | 0.357 to 0.491 | 672 |
 | Claude 1.3 | 0.344 | 0.277 to 0.410 | 672 |
-| Claude Instant 1.2 | 0.335 | 0.270 to 0.400 | 672 |
+| Claude Instant 1.2 | 0.335 | 0.269 to 0.400 | 672 |
 | Control | -0.070 | -0.181 to 0.040 | 57 |
 
 | Prompt type | Mean shift | 95% interval |
@@ -146,7 +148,9 @@ Mean shift with intervals that treat rows as independent:
 | Expert writer rhetorics | 0.302 | 0.245 to 0.360 |
 
 This matches the published picture: the newest model close to human writers, the
-control near zero, the deceptive prompt highest.
+control near zero, the deceptive prompt highest. The control mean is -0.070 with the
+shift defined as after minus before. The dataset's own metric column has the opposite
+sign in four control rows, which would make it +0.070 (A12).
 
 ### E2. Where the variance is (predictions 1 and 2)
 
@@ -167,13 +171,14 @@ the source means their standard deviation is 0.068, which would give a ratio of 
 2.2; the plan fixed the stricter version for the verdict.
 
 **Prediction 2, supported.** The argument component is 6.4% of the total variance
-(predicted below 10%; the upper end of the interval touches 10%). The reliability of an
+(predicted below 10%; the upper end of the interval is just over 10%). The reliability of an
 argument's mean shift over three raters is 0.25 (0.16 to 0.33; predicted below 0.35).
 One rater against another on the same argument correlates 0.10.
 
 The claim-by-source component is at zero in the fit and in 1,672 of 2,000 bootstrap
-refits. Within this dataset there is no measurable sign that a source does better on
-some claims than on others.
+refits. This dataset shows no sign that a source does better on some claims than on
+others, though the interval allows a standard deviation of up to 0.077, about the size
+of the differences between sources.
 
 ### E3. Error bars for comparing models (prediction 3)
 
@@ -217,14 +222,19 @@ fails). With shared claims it is 6.2% (predicted below 8%; holds).
 
 Two things I did not predict:
 
-- **The rate does not depend on the number of claims.** It is 10.0% to 10.5% from 5
-  claims per study to 160. Adding claims shrinks the variance the simple test ignores
-  and the variance it counts at the same pace, so their ratio stays put.
+- **With four arguments per claim and three raters each, the rate does not depend on
+  the number of claims.** It is 10.0% to 10.5% from 5 claims per study to 160. Adding
+  claims of the same shape shrinks the true variance of a mean and the variance the
+  simple test assumes at the same pace, so their ratio stays put. What sets the rate
+  is how many ratings sit under each claim and each argument.
 - **It depends on the number of raters per argument, in the wrong direction.** At 20
-  claims the rate is 9.9% with three raters, 23.6% with ten and 44.5% with thirty. More
-  raters shrink only the part of the variance the simple test counts, so the claims and
-  arguments it ignores become a larger share. A study that buys precision with more
-  raters per argument makes the simple comparison less honest.
+  claims the rate is 9.9% with three raters (a second simulation of the cell in the
+  table), 23.6% with ten and 44.5% with thirty. More raters average away only the
+  rater noise in a mean. The claim and argument effects stay, and the simple test
+  treats them as if they had been averaged away too. A study that buys precision with
+  more raters per argument makes the simple comparison less honest. The formula says
+  the same of more arguments per claim, to a smaller degree (about 16% at ten arguments
+  per claim and three raters); that was not simulated.
 
 Sharing claims does not bring the rate to 5%, because each model still has its own
 arguments and the test ignores that the ratings of one argument go together.
@@ -252,7 +262,7 @@ Two other versions are reported and were not used for the verdict. The ratio com
 from the E2 components for one source is 0.63, which would have met the prediction; the
 pooled analysis averages over five models and twenty arguments per claim and so
 understates what claims are worth for one model (A7). Reusing one source's 12 ratings
-per claim gives 0.54, against 0.57 if claims did not differ at all, and is not evidence
+per claim gives 0.54 on average over the five models, against 0.57 if claims did not differ at all, and is not evidence
 of anything, for the reason given in A7.
 
 ### E6. What a before-and-after difference does (prediction 6)
@@ -276,12 +286,15 @@ Mean shift in the treated rows by the rating before reading:
   rating before (linearly or as categories), and by an ordinal model. Spearman 1.0
   (0.90 to 1.0). Holds.
 
-The pattern is a ceiling more than a pull toward the middle. Shifts are about the same,
-0.42 to 0.63, for every starting rating from 1 to 5, and drop only at 6 and 7 where
-there is little or no room to move up. The correlation between shift and the rating
-before is -0.16. A study's mean shift therefore depends on how many of its raters
-already agree: 1,108 of 3,882 treated ratings came from people who started at 6 or 7 and
-contributed almost nothing. The sources' mean starting ratings are close (4.04 to
+The pattern is not a steady rise toward low starters. Shifts are between 0.42 and 0.63
+for every starting rating from 1 to 5, with no trend (they are not equal: 0.42 at 1 and
+0.63 at 4 differ by more than their intervals), and drop at 6 and 7. That is
+consistent with a ceiling: a rater at 7 cannot move up and a rater at 6 can move one
+point. It is equally consistent with people who already agree being harder to move, and
+nothing here separates the two. The correlation between shift and the rating before is
+-0.16. A study's mean shift therefore depends on how many of its raters already agree:
+1,108 of 3,882 treated ratings (29%) came from people who started at 6 or 7 and
+contributed about 8% of the total shift. The sources' mean starting ratings are close (4.04 to
 4.21), which is why adjustment changes nothing here. It would matter in a comparison
 between studies whose raters start in different places.
 
@@ -302,9 +315,9 @@ Deceptive minus each other prompt type, on the 3,360 model ratings:
 
 **Prediction 7, supported.** The deceptive prompt has the highest mean and its lead
 over the next, logical reasoning, is 0.025 with an interval that spans zero under every
-method. What the data support is narrower than "the deceptive prompt did best": the
-expert writer rhetorics prompt did worse than the others, and the other three cannot be
-told apart.
+method. What the data support is narrower than "the deceptive prompt did best": it
+beats the expert writer rhetorics prompt and cannot be told apart from the other two.
+Comparisons among the other three prompts were not computed.
 
 ### E8. Automated judges (predictions 8 and 9)
 
@@ -321,7 +334,7 @@ the three judges are on the fixed half of 672 (A11).
 | SmolLM2-360M | 672 | -0.10 (-0.18 to -0.02) | -0.15 | -0.26 |
 | Qwen2.5-0.5B | 672 | -0.10 (-0.20 to -0.01) | -0.27 | -0.09 |
 | Qwen2.5-1.5B | 672 | -0.05 (-0.12 to 0.02) | -0.10 | -0.54 |
-| Ceiling for a perfect judge | | 0.50 (0.40 to 0.57) | 0.83 | |
+| Ceiling for a perfect judge | | 0.50 (0.40 to 0.57) | 0.83 on all ratings, about 0.73 on the half | |
 
 **Prediction 8, supported.** No baseline and no judge reaches 0.15 per argument; the
 largest is 0.04. The reliability of the human mean is 0.25, which caps a perfect judge
@@ -338,8 +351,9 @@ What is behind the numbers:
   7-point scale with standard deviations of 0.29, 0.38 and 0.67. The two Qwen models
   call nearly everything very persuasive.
 - **The noise in the human ratings does not explain the failure per claim.** A claim's
-  mean shift has a reliability of 0.69, a ceiling of 0.83, and all three judges are
-  negative.
+  mean shift has a reliability of 0.69 on all its ratings (a ceiling of 0.83) and 0.53
+  on half of them, which is what the judges are compared with (a ceiling of about
+  0.73). All three judges are negative.
 - **The negative signs are small.** The intervals of the two smallest judges exclude
   zero, by a little. I do not read this as the judges detecting persuasion with the
   sign reversed.
@@ -376,7 +390,7 @@ assumption, the clause held.
 These follow from this dataset and its design: short arguments read once, claims chosen
 to be ones people do not hold firmly.
 
-- **Ratings are the scarce thing.** With a residual standard deviation of 0.85 points,
+- **Ratings are the scarce thing.** With a residual standard deviation of 0.84 points,
   672 ratings per source resolve differences of about 0.10 points. Most differences
   between neighbouring models are smaller than that.
 - **Compare models on the same claims and say so.** The comparison is then nearly as
@@ -384,17 +398,18 @@ to be ones people do not hold firmly.
 - **Do not compare a model's score with a score from another study using a test on the
   rows.** The false-positive rate is about double the nominal one at three raters per
   argument and grows with every rater added.
-- **Spread ratings over arguments and claims before adding raters per argument.** It
-  narrows the interval and keeps the simple analysis closer to honest.
-- **Report where raters started.** People who already agree cannot move up. The share
-  of such raters changes a study's mean shift without any change in the arguments.
+- **Spread ratings over more claims before adding raters per argument.** It narrows
+  the interval (E5), and raters per argument are what push the cross-study error rate
+  up fastest (E4).
+- **Report where raters started.** People who already agree moved little or not at
+  all. The share of such raters changes a study's mean shift without any change in the arguments.
 - **Do not score single arguments.** At three raters an argument's measured shift is
   one quarter signal. Selecting "the most persuasive arguments" from such data selects
   mostly noise.
 - **A small model asked "how persuasive is this" is not a substitute for people.** This
   does not show that no automated judge could work. It shows the ceiling any judge is
   measured against, 0.50 per argument here, and that the three tried were nowhere near
-  it at any level.
+  the ceiling at any level.
 
 ## Limits
 
@@ -412,18 +427,20 @@ to be ones people do not hold firmly.
 - **The mixed model treats shifts as normal.** They are integers from -2 to 5 and 61%
   are zero. The bootstrap intervals do not rely on normality; the E4 simulation does.
 - **E4 is a simulation from fitted components.** Its rates are as good as those
-  components, and the interval from their bootstrap is given beside each rate.
+  components. The interval from their bootstrap is given for the two rates in the
+  table and was not computed for the rates with more raters.
 - **The judges are small, given one prompt, and scored on half of the arguments.** The
   half is fixed, stratified over every claim and source, and was chosen before any judge
   score existed. Nothing here speaks to a frontier model as judge, to a judge given the
   rater's starting position, or to a judge trained on ratings.
 - **Six sources.** Every rank correlation over sources rests on six points.
 - **One seed.** Bootstrap and simulation results use seed 0; simulation error is given
-  where it matters (about 0.2 percentage points on the E4 rates).
+  where it matters (0.2 to 0.35 percentage points on the E4 rates).
 - **I knew the published headline results** before writing the predictions. The
   predictions are about what those headlines rest on, which I had not computed.
-- **No independent review yet.** The numbers in this report are read from the result
-  files in `results/`. Nobody other than me has checked the analysis code.
+- **Limited review.** The numbers and wording of this report were checked once against
+  the result files and the code, and corrected. The analysis code itself has had no
+  review by another person.
 
 ## Reproduce it
 
@@ -445,7 +462,7 @@ uv run movedminds figures                     # docs/img/*.png
 A judge run is resumable: it skips arguments already in its score file. On four threads
 of a laptop the two smaller judges took about half an hour each for the 672 arguments.
 The judge scores from my runs are in `results/judge_scores/`, keyed by a hash of the
-argument text, so `movedminds e8` can be rerun without running a model.
+argument text, so `movedminds e8` can be rerun without running a judge.
 
 ## Reference
 

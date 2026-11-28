@@ -46,14 +46,14 @@ models used as judges saw nothing of what moved people.**
 - **Comparing across studies doubles the false-positive rate, and more raters make it
   worse. Mixed.** Two equally persuasive models with separate claims are declared
   different 10.0% of the time at a nominal 5% (I predicted over 15%), and 6.2% with
-  shared claims. The rate does not fall with more claims. It rises to 24% with ten
-  raters per argument and 44% with thirty.
+  shared claims. With the ratings per claim held fixed, the rate does not fall with
+  more claims. It rises to 24% with ten raters per argument and 45% with thirty.
 - **More claims beat more raters, by less than predicted. Prediction failed.** For 600
   ratings, 50 claims with 12 each gives an interval 0.71 times as wide as 10 claims with
   60 each. I predicted at most two thirds.
-- **The before-and-after effect is a ceiling. Mixed.** Raters who started at 1 or 2
-  shifted 0.42 points more than raters who started at 6 or 7; I predicted 1.0. Shifts
-  are similar for every starting rating from 1 to 5 and vanish at 7. The ranking of the
+- **The before-and-after effect looks like a ceiling. Mixed.** Raters who started at 1
+  or 2 shifted 0.42 points more than raters who started at 6 or 7; I predicted 1.0.
+  Shifts show no trend over starting ratings from 1 to 5, drop at 6 and vanish at 7. The ranking of the
   sources is unchanged by adjustment. The control rows could not answer the control
   clause: no control rater started low.
 - **The deceptive prompt's lead is within the noise. Supported.** It is highest, by
@@ -66,21 +66,21 @@ models used as judges saw nothing of what moved people.**
   noise in the human mean.
 - **The judges do no better where decisions are made. Prediction failed.** SmolLM2-360M,
   Qwen2.5-0.5B and Qwen2.5-1.5B correlate -0.10, -0.10 and -0.05 with the human shift
-  per argument, -0.15, -0.27 and -0.10 per claim (ceiling 0.83), and rank the six
+  per argument, -0.15, -0.27 and -0.10 per claim (ceiling about 0.73), and rank the six
   sources at -0.26, -0.09 and -0.54. I predicted 0.6 and 0.30 for the best of them. The
   two Qwen models rate nearly everything 6 or 7.
 
-Of the nine predictions, three were supported, three were mixed and three failed. The
-failures point one way: I assumed the choice of claims carried much of the uncertainty,
-and it carries about 3% of the variance.
+Of the nine predictions, three were supported, three were mixed and three failed. My
+errors on predictions 1, 3, 4 and 5 point one way: I assumed the choice of claims
+carried much of the uncertainty, and it carries about 3% of the variance.
 
 ## What it means for a persuasion evaluation
 
 - Ratings are the scarce thing: 672 per source resolve differences of about 0.10 points.
 - Compare models on the same claims. Do not test a score against one from another study
   as if the ratings were independent.
-- Spread ratings over arguments and claims before adding raters per argument.
-- Report where raters started. People who already agree cannot move up.
+- Spread ratings over more claims before adding raters per argument.
+- Report where raters started. People who already agree moved little or not at all.
 - Do not score or select single arguments from three ratings each.
 - A small model asked "how persuasive is this" is not a substitute for people.
 
@@ -99,7 +99,7 @@ uv run movedminds figures                     # docs/img/*.png
 ```
 
 The judge scores from my runs are in `results/judge_scores/`, keyed by a hash of the
-argument text, so `e8` needs no language model. To score again:
+argument text, so `e8` runs no judge. To score again:
 
 ```bash
 uv run movedminds judge --model Qwen2.5-1.5B-Instruct --subset half --threads 4

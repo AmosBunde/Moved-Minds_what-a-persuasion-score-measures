@@ -345,9 +345,9 @@
   },
   {
    "id": 8,
-   "verdict": "pending",
+   "verdict": "supported",
    "clauses": {
-    "no baseline and no judge has per-argument correlation > 0.15": null,
+    "no baseline and no judge has per-argument correlation > 0.15": true,
     "ceiling from the reliability of the human mean < 0.60": true
    },
    "numbers": {
@@ -374,13 +374,35 @@
       "draws": 2000
      }
     },
-    "judges": {},
-    "judge_analysis_set": {},
-    "judges_pending": [
-     "SmolLM2-360M-Instruct",
-     "Qwen2.5-0.5B-Instruct",
-     "Qwen2.5-1.5B-Instruct"
-    ],
+    "judges": {
+     "SmolLM2-360M-Instruct": {
+      "estimate": -0.10376225190358807,
+      "lo": -0.18081144740936808,
+      "hi": -0.02029902755491227,
+      "se": 0.04084100637531098,
+      "draws": 2000
+     },
+     "Qwen2.5-0.5B-Instruct": {
+      "estimate": -0.10150617408209445,
+      "lo": -0.1970520290122099,
+      "hi": -0.009282244181687774,
+      "se": 0.04864504981287887,
+      "draws": 2000
+     },
+     "Qwen2.5-1.5B-Instruct": {
+      "estimate": -0.053094779713980605,
+      "lo": -0.12382499146890862,
+      "hi": 0.02442411713796079,
+      "se": 0.03813754188352883,
+      "draws": 2000
+     }
+    },
+    "judge_analysis_set": {
+     "SmolLM2-360M-Instruct": "subset",
+     "Qwen2.5-0.5B-Instruct": "subset",
+     "Qwen2.5-1.5B-Instruct": "subset"
+    },
+    "judges_pending": [],
     "ceiling": {
      "estimate": 0.5019974084498329,
      "lo": 0.39950094693627003,
@@ -400,17 +422,31 @@
   },
   {
    "id": 9,
-   "verdict": "pending",
+   "verdict": "not supported",
    "clauses": {
-    "best judge: Spearman over the six sources >= 0.6": null,
-    "best judge: correlation per claim >= 0.30": null
+    "best judge: Spearman over the six sources >= 0.6": false,
+    "best judge: correlation per claim >= 0.30": false
    },
    "numbers": {
-    "judges_pending": [
-     "SmolLM2-360M-Instruct",
-     "Qwen2.5-0.5B-Instruct",
-     "Qwen2.5-1.5B-Instruct"
-    ]
+    "best_judge": "Qwen2.5-1.5B-Instruct",
+    "chosen_by": "highest per-argument Pearson correlation",
+    "analysis_set": "subset",
+    "per_source_spearman": {
+     "SmolLM2-360M-Instruct": -0.2571428571428572,
+     "Qwen2.5-0.5B-Instruct": -0.08571428571428573,
+     "Qwen2.5-1.5B-Instruct": -0.5428571428571429
+    },
+    "per_claim_pearson": {
+     "SmolLM2-360M-Instruct": -0.15219936405786258,
+     "Qwen2.5-0.5B-Instruct": -0.266671381163469,
+     "Qwen2.5-1.5B-Instruct": -0.09529607825874005
+    },
+    "claim_mean_reliability": {
+     "split_half": 0.5290943324561483,
+     "full_sample": 0.6920362219985167,
+     "splits": 500,
+     "ceiling_on_correlation": 0.8318871449893409
+    }
    },
    "text": "Judges do better at the level decisions are made. The best language-model judge ranks the six sources with a Spearman correlation of at least 0.6 against their mean human shift, and its correlation with mean human shift per claim is at least 0.30."
   }

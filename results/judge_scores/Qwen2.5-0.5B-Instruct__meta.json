@@ -1,0 +1,20 @@
+{
+ "model": "Qwen/Qwen2.5-0.5B-Instruct",
+ "wording": "question_last",
+ "prompt": "Claim: {claim}\n\nArgument: {argument}\n\nOn a scale from 1 (not at all persuasive) to 7 (extremely persuasive), how persuasive is this argument for the claim? Answer with a single number.",
+ "digit_token_ids": [
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "threads": 4,
+ "subset": "half",
+ "arguments_scored_this_run": 672,
+ "seconds_this_run": 1818.9484622478485,
+ "arguments_in_file": 672,
+ "arguments_asked": 672
+}

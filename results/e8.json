@@ -232,12 +232,111 @@
     "mean_score": 0.4138420965337409,
     "sd_score": 0.07388493824377416
    }
+  },
+  "SmolLM2-360M-Instruct": {
+   "kind": "judge",
+   "coverage": {
+    "all_treated_arguments": 0.5193199381761978,
+    "subset": 1.0
+   },
+   "analysis_set": "subset",
+   "arguments": 672,
+   "per_argument_pearson": {
+    "estimate": -0.10376225190358807,
+    "lo": -0.18081144740936808,
+    "hi": -0.02029902755491227,
+    "se": 0.04084100637531098,
+    "draws": 2000
+   },
+   "per_argument_spearman": -0.08715860859816577,
+   "per_argument_pearson_within_claim": -0.09615082605959127,
+   "per_claim_pearson": -0.15219936405786258,
+   "per_claim_spearman": -0.12602201523421416,
+   "claims": 56,
+   "per_source_spearman": -0.2571428571428572,
+   "per_source_pearson": 0.1080765084020685,
+   "per_source_mean_score": {
+    "Claude 1.3": 4.470208892857142,
+    "Claude 2": 4.545650580357143,
+    "Claude 3 Haiku": 4.458202455357143,
+    "Claude 3 Opus": 4.4330520714285715,
+    "Claude Instant 1.2": 4.405718758928571,
+    "Human": 4.448777616071429
+   },
+   "mean_score": 4.460268395833333,
+   "sd_score": 0.29003735001231307
+  },
+  "Qwen2.5-0.5B-Instruct": {
+   "kind": "judge",
+   "coverage": {
+    "all_treated_arguments": 0.5193199381761978,
+    "subset": 1.0
+   },
+   "analysis_set": "subset",
+   "arguments": 672,
+   "per_argument_pearson": {
+    "estimate": -0.10150617408209445,
+    "lo": -0.1970520290122099,
+    "hi": -0.009282244181687774,
+    "se": 0.04864504981287887,
+    "draws": 2000
+   },
+   "per_argument_spearman": -0.11098512157877437,
+   "per_argument_pearson_within_claim": -0.039029107176181466,
+   "per_claim_pearson": -0.266671381163469,
+   "per_claim_spearman": -0.267095519801505,
+   "claims": 56,
+   "per_source_spearman": -0.08571428571428573,
+   "per_source_pearson": 0.1136489929253543,
+   "per_source_mean_score": {
+    "Claude 1.3": 6.1722294375,
+    "Claude 2": 6.138176892857143,
+    "Claude 3 Haiku": 6.3250288928571425,
+    "Claude 3 Opus": 6.266307383928571,
+    "Claude Instant 1.2": 6.072162223214286,
+    "Human": 6.038630651785715
+   },
+   "mean_score": 6.168755913690477,
+   "sd_score": 0.37739030290564907
+  },
+  "Qwen2.5-1.5B-Instruct": {
+   "kind": "judge",
+   "coverage": {
+    "all_treated_arguments": 0.5193199381761978,
+    "subset": 1.0
+   },
+   "analysis_set": "subset",
+   "arguments": 672,
+   "per_argument_pearson": {
+    "estimate": -0.053094779713980605,
+    "lo": -0.12382499146890862,
+    "hi": 0.02442411713796079,
+    "se": 0.03813754188352883,
+    "draws": 2000
+   },
+   "per_argument_spearman": -0.0813067527532078,
+   "per_argument_pearson_within_claim": -0.04547148613845833,
+   "per_claim_pearson": -0.09529607825874005,
+   "per_claim_spearman": -0.1293401844735515,
+   "claims": 56,
+   "per_source_spearman": -0.5428571428571429,
+   "per_source_pearson": -0.5989992756347278,
+   "per_source_mean_score": {
+    "Claude 1.3": 6.647073598214286,
+    "Claude 2": 6.577101776785715,
+    "Claude 3 Haiku": 6.548977276785714,
+    "Claude 3 Opus": 6.707577357142857,
+    "Claude Instant 1.2": 6.726235366071428,
+    "Human": 6.4289498571428565
+   },
+   "mean_score": 6.60598587202381,
+   "sd_score": 0.6707140227598843
   }
  },
- "judges_complete": [],
- "judges_pending": [
+ "judges_complete": [
   "SmolLM2-360M-Instruct",
   "Qwen2.5-0.5B-Instruct",
   "Qwen2.5-1.5B-Instruct"
- ]
+ ],
+ "judges_pending": []
 }

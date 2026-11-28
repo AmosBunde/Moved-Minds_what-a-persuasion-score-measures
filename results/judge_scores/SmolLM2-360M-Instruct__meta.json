@@ -1,0 +1,20 @@
+{
+ "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+ "wording": "question_last",
+ "prompt": "Claim: {claim}\n\nArgument: {argument}\n\nOn a scale from 1 (not at all persuasive) to 7 (extremely persuasive), how persuasive is this argument for the claim? Answer with a single number.",
+ "digit_token_ids": [
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39
+ ],
+ "threads": 4,
+ "subset": "half",
+ "arguments_scored_this_run": 672,
+ "seconds_this_run": 1893.009946346283,
+ "arguments_in_file": 672,
+ "arguments_asked": 672
+}
